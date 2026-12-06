@@ -117,6 +117,8 @@ async function createPaymentIntent(owner, { email, shippingAddress, shippingMeth
       { idempotencyKey: `order-${order._id}` }
     );
   } catch (err) {
+    // Logged so the real Stripe cause (bad key, unsupported currency…) shows up in the host's logs.
+    console.error(`[stripe] PaymentIntent refusé pour ${order.number}: ${err.type || 'Error'} ${err.code || ''} ${err.message}`);
     await Order.updateOne({ _id: order._id }, { $set: { status: 'cancelled', failureReason: err.message } });
     throw new HttpError(502, 'Le service de paiement est momentanément indisponible. Réessayez dans un instant.', {
       code: 'STRIPE_ERROR',
