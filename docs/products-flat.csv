@@ -1,0 +1,48 @@
+﻿product_slug,product_name,brand,category,subcategory,sku,variant,price_dt,compare_at_dt,stock,image
+elyssa-air-14,Elyssa Air 14,Elyssa,portables,Ultrabook,QRT-PRT-ELYSSA-AIR-14-16GO512G-ARGENT,16 Go / 512 Go SSD · Argent,2899.000,,7,/images/products/elyssa-air-14/argent-1.webp
+elyssa-air-14,Elyssa Air 14,Elyssa,portables,Ultrabook,QRT-PRT-ELYSSA-AIR-14-16GO512G-BLEUNUIT,16 Go / 512 Go SSD · Bleu nuit,2899.000,,4,/images/products/elyssa-air-14/bleu-nuit-1.webp
+elyssa-air-14,Elyssa Air 14,Elyssa,portables,Ultrabook,QRT-PRT-ELYSSA-AIR-14-32GO1TOS-ARGENT,32 Go / 1 To SSD · Argent,3499.000,,3,/images/products/elyssa-air-14/argent-1.webp
+elyssa-book-15,Elyssa Book 15,Elyssa,portables,Bureautique,QRT-PRT-ELYSSA-BOOK-15-16GO512G,16 Go / 512 Go SSD,2299.000,2549.000,12,/images/products/elyssa-book-15/gris-1.webp
+elyssa-book-15,Elyssa Book 15,Elyssa,portables,Bureautique,QRT-PRT-ELYSSA-BOOK-15-24GO512G,24 Go / 512 Go SSD,2449.000,,6,/images/products/elyssa-book-15/gris-1.webp
+hamilcar-g15,Hamilcar G15,Hamilcar,portables,Gaming,QRT-PRT-HAMILCAR-G15-16GO512G,16 Go / 512 Go SSD,3399.000,,5,/images/products/hamilcar-g15/noir-1.webp
+hamilcar-g15,Hamilcar G15,Hamilcar,portables,Gaming,QRT-PRT-HAMILCAR-G15-32GO1TOS,32 Go / 1 To SSD,3899.000,,2,/images/products/hamilcar-g15/noir-1.webp
+hamilcar-g17-pro,Hamilcar G17 Pro,Hamilcar,portables,Gaming,QRT-PRT-HAMILCAR-G17-P-32GO1TOS,32 Go / 1 To SSD,5799.000,,2,/images/products/hamilcar-g17-pro/noir-1.webp
+magon-pro-14,Magon Pro 14,Magon,portables,Professionnel,QRT-PRT-MAGON-PRO-14-16GO512G,16 Go / 512 Go SSD,4299.000,,4,/images/products/magon-pro-14/graphite-1.webp
+magon-pro-14,Magon Pro 14,Magon,portables,Professionnel,QRT-PRT-MAGON-PRO-14-32GO1TOS,32 Go / 1 To SSD,4999.000,,0,/images/products/magon-pro-14/graphite-1.webp
+zama-z5,Processeur Zama Z5,Zama,composants,Processeur,QRT-CMP-ZAMA-Z5-STD,Standard,699.000,,9,/images/products/zama-z5/std-1.webp
+zama-z7,Processeur Zama Z7,Zama,composants,Processeur,QRT-CMP-ZAMA-Z7-STD,Standard,1349.000,,3,/images/products/zama-z7/std-1.webp
+utica-8g,Carte graphique Utica 8G,Utica,composants,Carte graphique,QRT-CMP-UTICA-8G-STANDARD,Standard,1449.000,,6,/images/products/utica-8g/std-1.webp
+utica-8g,Carte graphique Utica 8G,Utica,composants,Carte graphique,QRT-CMP-UTICA-8G-OCOVERCL,OC (overclockée),1549.000,,4,/images/products/utica-8g/std-1.webp
+utica-12g-ti,Carte graphique Utica 12G Ti,Utica,composants,Carte graphique,QRT-CMP-UTICA-12G-TI-STD,Standard,2599.000,,2,/images/products/utica-12g-ti/std-1.webp
+kerkouane-ddr5,Mémoire Kerkouane DDR5,Kerkouane,composants,Mémoire RAM,QRT-CMP-KERKOUANE-DDR5-16GO2856,16 Go (2×8) – 5600 MT/s,289.000,,15,/images/products/kerkouane-ddr5/std-1.webp
+kerkouane-ddr5,Mémoire Kerkouane DDR5,Kerkouane,composants,Mémoire RAM,QRT-CMP-KERKOUANE-DDR5-32GO2166,32 Go (2×16) – 6000 MT/s,529.000,,8,/images/products/kerkouane-ddr5/std-1.webp
+byrsa-b760m,Carte mère Byrsa B760M,Byrsa,composants,Carte mère,QRT-CMP-BYRSA-B760M-STANDARD,Standard,549.000,,5,/images/products/byrsa-b760m/std-1.webp
+byrsa-b760m,Carte mère Byrsa B760M,Byrsa,composants,Carte mère,QRT-CMP-BYRSA-B760M-WIFI6E,Wi-Fi 6E,649.000,,3,/images/products/byrsa-b760m/wifi-1.webp
+byrsa-velox-nvme,SSD Byrsa Velox NVMe Gen4,Byrsa,stockage,SSD interne NVMe,QRT-STO-BYRSA-VELOX-NV-500GO,500 Go,189.000,,20,/images/products/byrsa-velox-nvme/500-1.webp
+byrsa-velox-nvme,SSD Byrsa Velox NVMe Gen4,Byrsa,stockage,SSD interne NVMe,QRT-STO-BYRSA-VELOX-NV-1TO,1 To,299.000,349.000,14,/images/products/byrsa-velox-nvme/1to-1.webp
+byrsa-velox-nvme,SSD Byrsa Velox NVMe Gen4,Byrsa,stockage,SSD interne NVMe,QRT-STO-BYRSA-VELOX-NV-2TO,2 To,579.000,,6,/images/products/byrsa-velox-nvme/2to-1.webp
+byrsa-core-sata,"SSD Byrsa Core SATA 2,5""",Byrsa,stockage,SSD interne SATA,QRT-STO-BYRSA-CORE-SAT-512GO,512 Go,149.000,,10,/images/products/byrsa-core-sata/512-1.webp
+byrsa-core-sata,"SSD Byrsa Core SATA 2,5""",Byrsa,stockage,SSD interne SATA,QRT-STO-BYRSA-CORE-SAT-1TO,1 To,249.000,,7,/images/products/byrsa-core-sata/1to-1.webp
+byrsa-go-portable,SSD externe Byrsa Go,Byrsa,stockage,SSD externe,QRT-STO-BYRSA-GO-PORTA-1TO-NOIR,1 To · Noir,349.000,,6,/images/products/byrsa-go-portable/noir-1.webp
+byrsa-go-portable,SSD externe Byrsa Go,Byrsa,stockage,SSD externe,QRT-STO-BYRSA-GO-PORTA-1TO-SABLE,1 To · Sable,349.000,,3,/images/products/byrsa-go-portable/sable-1.webp
+byrsa-go-portable,SSD externe Byrsa Go,Byrsa,stockage,SSD externe,QRT-STO-BYRSA-GO-PORTA-2TO-NOIR,2 To · Noir,599.000,,2,/images/products/byrsa-go-portable/noir-1.webp
+byrsa-vault-hdd,Disque dur externe Byrsa Vault,Byrsa,stockage,Disque dur externe,QRT-STO-BYRSA-VAULT-HD-2TO,2 To,279.000,,8,/images/products/byrsa-vault-hdd/noir-1.webp
+byrsa-vault-hdd,Disque dur externe Byrsa Vault,Byrsa,stockage,Disque dur externe,QRT-STO-BYRSA-VAULT-HD-4TO,4 To,429.000,,1,/images/products/byrsa-vault-hdd/noir-1.webp
+salammbo-v24,Écran Salammbô V24,Salammbô,ecrans,Bureautique,QRT-ECR-SALAMMBO-V24-STD,Standard,399.000,,11,/images/products/salammbo-v24/std-1.webp
+salammbo-g27,Écran gaming Salammbô G27,Salammbô,ecrans,Gaming,QRT-ECR-SALAMMBO-G27-27,"27""",949.000,,5,/images/products/salammbo-g27/std-1.webp
+salammbo-g27,Écran gaming Salammbô G27,Salammbô,ecrans,Gaming,QRT-ECR-SALAMMBO-G27-32,"32""",1249.000,,2,/images/products/salammbo-g27/std-1.webp
+salammbo-p27-4k,Écran Salammbô P27 4K USB-C,Salammbô,ecrans,Professionnel,QRT-ECR-SALAMMBO-P27-4-STD,Standard,1499.000,,3,/images/products/salammbo-p27-4k/std-1.webp
+salammbo-c34-ultrawide,Écran incurvé Salammbô C34,Salammbô,ecrans,Ultra-large,QRT-ECR-SALAMMBO-C34-U-STD,Standard,1699.000,1899.000,2,/images/products/salammbo-c34-ultrawide/std-1.webp
+dougga-k75,Clavier mécanique Dougga K75,Dougga,accessoires,Clavier,QRT-ACC-DOUGGA-K75-AZERTYFR-ROUGESLI-NOIR,AZERTY (FR) · Rouges (linéaires) · Noir,219.000,,8,/images/products/dougga-k75/noir-1.webp
+dougga-k75,Clavier mécanique Dougga K75,Dougga,accessoires,Clavier,QRT-ACC-DOUGGA-K75-AZERTYFR-MARRONST-NOIR,AZERTY (FR) · Marrons (tactiles) · Noir,219.000,,5,/images/products/dougga-k75/noir-1.webp
+dougga-k75,Clavier mécanique Dougga K75,Dougga,accessoires,Clavier,QRT-ACC-DOUGGA-K75-QWERTYUS-ROUGESLI-NOIR,QWERTY (US) · Rouges (linéaires) · Noir,219.000,,3,/images/products/dougga-k75/noir-1.webp
+dougga-k75,Clavier mécanique Dougga K75,Dougga,accessoires,Clavier,QRT-ACC-DOUGGA-K75-AZERTYFR-ROUGESLI-POURPRE,AZERTY (FR) · Rouges (linéaires) · Pourpre,239.000,,4,/images/products/dougga-k75/pourpre-1.webp
+dougga-m3,Souris sans fil Dougga M3,Dougga,accessoires,Souris,QRT-ACC-DOUGGA-M3-NOIR,Noir,89.000,,25,/images/products/dougga-m3/noir-1.webp
+dougga-m3,Souris sans fil Dougga M3,Dougga,accessoires,Souris,QRT-ACC-DOUGGA-M3-BLANC,Blanc,89.000,,12,/images/products/dougga-m3/blanc-1.webp
+dougga-m3,Souris sans fil Dougga M3,Dougga,accessoires,Souris,QRT-ACC-DOUGGA-M3-SABLE,Sable,89.000,,0,/images/products/dougga-m3/sable-1.webp
+dougga-m8-gaming,Souris gaming Dougga M8,Dougga,accessoires,Souris,QRT-ACC-DOUGGA-M8-GAMI-STD,Standard,159.000,,10,/images/products/dougga-m8-gaming/noir-1.webp
+dougga-h7,Casque gaming Dougga H7,Dougga,accessoires,Casque,QRT-ACC-DOUGGA-H7-NOIR,Noir,249.000,,7,/images/products/dougga-h7/noir-1.webp
+dougga-h7,Casque gaming Dougga H7,Dougga,accessoires,Casque,QRT-ACC-DOUGGA-H7-POURPRE,Pourpre,249.000,,3,/images/products/dougga-h7/pourpre-1.webp
+dougga-c1-webcam,Webcam Dougga C1,Dougga,accessoires,Webcam,QRT-ACC-DOUGGA-C1-WEBC-1080P30I,1080p 30 i/s,139.000,,9,/images/products/dougga-c1-webcam/1080-1.webp
+dougga-c1-webcam,Webcam Dougga C1,Dougga,accessoires,Webcam,QRT-ACC-DOUGGA-C1-WEBC-4K30IS,4K 30 i/s,299.000,,4,/images/products/dougga-c1-webcam/4k-1.webp
+dougga-hub-7en1,Hub USB-C Dougga 7-en-1,Dougga,accessoires,Hub & adaptateur,QRT-ACC-DOUGGA-HUB-7EN-STD,Standard,99.000,,18,/images/products/dougga-hub-7en1/gris-1.webp

@@ -1,0 +1,2280 @@
+[
+  {
+    "slug": "elyssa-air-14",
+    "name": "Elyssa Air 14",
+    "brand": "Elyssa",
+    "categorySlug": "portables",
+    "subcategory": "Ultrabook",
+    "shortDescription": "Ultrabook 14\" léger (1,2 kg) avec écran 2,8K et 15 h d'autonomie.",
+    "description": "L'Elyssa Air 14 est pensé pour ceux qui travaillent partout : châssis aluminium de 1,2 kg, écran 14\" 2,8K très net et autonomie jusqu'à 15 heures. Le processeur Intel Core Ultra 5 gère sans effort la bureautique, la navigation et le montage photo léger.",
+    "price": 2899000,
+    "compareAtPrice": null,
+    "currency": "TND",
+    "stock": 14,
+    "image": "/images/products/elyssa-air-14/argent-1.webp",
+    "images": [
+      "/images/products/elyssa-air-14/argent-1.webp",
+      "/images/products/elyssa-air-14/argent-2.webp",
+      "/images/products/elyssa-air-14/bleu-nuit-1.webp",
+      "/images/products/elyssa-air-14/bleu-nuit-2.webp"
+    ],
+    "specs": [
+      {
+        "label": "Processeur",
+        "value": "Intel Core Ultra 5 125H"
+      },
+      {
+        "label": "Écran",
+        "value": "14\" 2,8K (2880×1800) 90 Hz"
+      },
+      {
+        "label": "Graphique",
+        "value": "Intel Arc intégré"
+      },
+      {
+        "label": "Poids",
+        "value": "1,2 kg"
+      },
+      {
+        "label": "Autonomie",
+        "value": "Jusqu'à 15 h"
+      },
+      {
+        "label": "Système",
+        "value": "Windows 11 Famille"
+      },
+      {
+        "label": "Ports",
+        "value": "2× USB-C (Thunderbolt 4), 1× USB-A, HDMI 2.1, jack 3,5 mm"
+      }
+    ],
+    "tags": [
+      "ultrabook",
+      "léger",
+      "étudiant",
+      "bureautique"
+    ],
+    "badges": [],
+    "isFeatured": true,
+    "warrantyMonths": 24,
+    "options": [
+      {
+        "name": "Configuration",
+        "values": [
+          "16 Go / 512 Go SSD",
+          "32 Go / 1 To SSD"
+        ]
+      },
+      {
+        "name": "Couleur",
+        "values": [
+          "Argent",
+          "Bleu nuit"
+        ]
+      }
+    ],
+    "defaultVariantSku": "QRT-PRT-ELYSSA-AIR-14-16GO512G-ARGENT",
+    "variants": [
+      {
+        "sku": "QRT-PRT-ELYSSA-AIR-14-16GO512G-ARGENT",
+        "label": "16 Go / 512 Go SSD · Argent",
+        "options": {
+          "Configuration": "16 Go / 512 Go SSD",
+          "Couleur": "Argent"
+        },
+        "price": 2899000,
+        "compareAtPrice": null,
+        "stock": 7,
+        "image": "/images/products/elyssa-air-14/argent-1.webp",
+        "images": [
+          "/images/products/elyssa-air-14/argent-1.webp",
+          "/images/products/elyssa-air-14/argent-2.webp"
+        ]
+      },
+      {
+        "sku": "QRT-PRT-ELYSSA-AIR-14-16GO512G-BLEUNUIT",
+        "label": "16 Go / 512 Go SSD · Bleu nuit",
+        "options": {
+          "Configuration": "16 Go / 512 Go SSD",
+          "Couleur": "Bleu nuit"
+        },
+        "price": 2899000,
+        "compareAtPrice": null,
+        "stock": 4,
+        "image": "/images/products/elyssa-air-14/bleu-nuit-1.webp",
+        "images": [
+          "/images/products/elyssa-air-14/bleu-nuit-1.webp",
+          "/images/products/elyssa-air-14/bleu-nuit-2.webp"
+        ]
+      },
+      {
+        "sku": "QRT-PRT-ELYSSA-AIR-14-32GO1TOS-ARGENT",
+        "label": "32 Go / 1 To SSD · Argent",
+        "options": {
+          "Configuration": "32 Go / 1 To SSD",
+          "Couleur": "Argent"
+        },
+        "price": 3499000,
+        "compareAtPrice": null,
+        "stock": 3,
+        "image": "/images/products/elyssa-air-14/argent-1.webp",
+        "images": [
+          "/images/products/elyssa-air-14/argent-1.webp",
+          "/images/products/elyssa-air-14/argent-2.webp"
+        ]
+      }
+    ],
+    "isActive": true
+  },
+  {
+    "slug": "elyssa-book-15",
+    "name": "Elyssa Book 15",
+    "brand": "Elyssa",
+    "categorySlug": "portables",
+    "subcategory": "Bureautique",
+    "shortDescription": "PC portable 15,6\" Full HD polyvalent pour les études et le bureau.",
+    "description": "Un PC portable fiable pour tous les jours : écran 15,6\" Full HD IPS, processeur Intel Core i5 de 13ᵉ génération et SSD rapide. Le pavé numérique et le clavier rétroéclairé facilitent les longues sessions de travail.",
+    "price": 2299000,
+    "compareAtPrice": 2549000,
+    "currency": "TND",
+    "stock": 18,
+    "image": "/images/products/elyssa-book-15/gris-1.webp",
+    "images": [
+      "/images/products/elyssa-book-15/gris-1.webp",
+      "/images/products/elyssa-book-15/gris-2.webp"
+    ],
+    "specs": [
+      {
+        "label": "Processeur",
+        "value": "Intel Core i5-13420H"
+      },
+      {
+        "label": "Écran",
+        "value": "15,6\" Full HD IPS 60 Hz"
+      },
+      {
+        "label": "Graphique",
+        "value": "Intel UHD intégré"
+      },
+      {
+        "label": "Poids",
+        "value": "1,7 kg"
+      },
+      {
+        "label": "Autonomie",
+        "value": "Jusqu'à 8 h"
+      },
+      {
+        "label": "Système",
+        "value": "FreeDOS"
+      },
+      {
+        "label": "Ports",
+        "value": "1× USB-C, 2× USB-A, HDMI, RJ45, lecteur SD"
+      }
+    ],
+    "tags": [
+      "bureautique",
+      "étudiant",
+      "pavé numérique"
+    ],
+    "badges": [
+      "PROMO"
+    ],
+    "isFeatured": false,
+    "warrantyMonths": 12,
+    "options": [
+      {
+        "name": "Configuration",
+        "values": [
+          "16 Go / 512 Go SSD",
+          "24 Go / 512 Go SSD"
+        ]
+      }
+    ],
+    "defaultVariantSku": "QRT-PRT-ELYSSA-BOOK-15-16GO512G",
+    "variants": [
+      {
+        "sku": "QRT-PRT-ELYSSA-BOOK-15-16GO512G",
+        "label": "16 Go / 512 Go SSD",
+        "options": {
+          "Configuration": "16 Go / 512 Go SSD"
+        },
+        "price": 2299000,
+        "compareAtPrice": 2549000,
+        "stock": 12,
+        "image": "/images/products/elyssa-book-15/gris-1.webp",
+        "images": [
+          "/images/products/elyssa-book-15/gris-1.webp",
+          "/images/products/elyssa-book-15/gris-2.webp"
+        ]
+      },
+      {
+        "sku": "QRT-PRT-ELYSSA-BOOK-15-24GO512G",
+        "label": "24 Go / 512 Go SSD",
+        "options": {
+          "Configuration": "24 Go / 512 Go SSD"
+        },
+        "price": 2449000,
+        "compareAtPrice": null,
+        "stock": 6,
+        "image": "/images/products/elyssa-book-15/gris-1.webp",
+        "images": [
+          "/images/products/elyssa-book-15/gris-1.webp",
+          "/images/products/elyssa-book-15/gris-2.webp"
+        ]
+      }
+    ],
+    "isActive": true
+  },
+  {
+    "slug": "hamilcar-g15",
+    "name": "Hamilcar G15",
+    "brand": "Hamilcar",
+    "categorySlug": "portables",
+    "subcategory": "Gaming",
+    "shortDescription": "PC portable gamer 15,6\" 144 Hz avec RTX 4050 6 Go.",
+    "description": "Le Hamilcar G15 fait tourner les jeux récents en Full HD avec sa carte graphique RTX 4050 et son écran 144 Hz. Double ventilation, clavier rétroéclairé et touches ZQSD mises en évidence : il est prêt pour de longues parties.",
+    "price": 3399000,
+    "compareAtPrice": null,
+    "currency": "TND",
+    "stock": 7,
+    "image": "/images/products/hamilcar-g15/noir-1.webp",
+    "images": [
+      "/images/products/hamilcar-g15/noir-1.webp",
+      "/images/products/hamilcar-g15/noir-2.webp"
+    ],
+    "specs": [
+      {
+        "label": "Processeur",
+        "value": "Intel Core i5-13420H"
+      },
+      {
+        "label": "Écran",
+        "value": "15,6\" Full HD IPS 144 Hz"
+      },
+      {
+        "label": "Graphique",
+        "value": "NVIDIA GeForce RTX 4050 6 Go"
+      },
+      {
+        "label": "Poids",
+        "value": "2,3 kg"
+      },
+      {
+        "label": "Système",
+        "value": "Windows 11 Famille"
+      },
+      {
+        "label": "Ports",
+        "value": "USB-C, 3× USB-A, HDMI 2.1, RJ45"
+      }
+    ],
+    "tags": [
+      "gaming",
+      "rtx",
+      "144hz"
+    ],
+    "badges": [],
+    "isFeatured": true,
+    "warrantyMonths": 24,
+    "options": [
+      {
+        "name": "Configuration",
+        "values": [
+          "16 Go / 512 Go SSD",
+          "32 Go / 1 To SSD"
+        ]
+      }
+    ],
+    "defaultVariantSku": "QRT-PRT-HAMILCAR-G15-16GO512G",
+    "variants": [
+      {
+        "sku": "QRT-PRT-HAMILCAR-G15-16GO512G",
+        "label": "16 Go / 512 Go SSD",
+        "options": {
+          "Configuration": "16 Go / 512 Go SSD"
+        },
+        "price": 3399000,
+        "compareAtPrice": null,
+        "stock": 5,
+        "image": "/images/products/hamilcar-g15/noir-1.webp",
+        "images": [
+          "/images/products/hamilcar-g15/noir-1.webp",
+          "/images/products/hamilcar-g15/noir-2.webp"
+        ]
+      },
+      {
+        "sku": "QRT-PRT-HAMILCAR-G15-32GO1TOS",
+        "label": "32 Go / 1 To SSD",
+        "options": {
+          "Configuration": "32 Go / 1 To SSD"
+        },
+        "price": 3899000,
+        "compareAtPrice": null,
+        "stock": 2,
+        "image": "/images/products/hamilcar-g15/noir-1.webp",
+        "images": [
+          "/images/products/hamilcar-g15/noir-1.webp",
+          "/images/products/hamilcar-g15/noir-2.webp"
+        ]
+      }
+    ],
+    "isActive": true
+  },
+  {
+    "slug": "hamilcar-g17-pro",
+    "name": "Hamilcar G17 Pro",
+    "brand": "Hamilcar",
+    "categorySlug": "portables",
+    "subcategory": "Gaming",
+    "shortDescription": "Portable gamer 17,3\" QHD 240 Hz, Core i7 et RTX 4070.",
+    "description": "Le haut de gamme Hamilcar : grand écran 17,3\" QHD à 240 Hz, processeur Intel Core i7-14700HX et RTX 4070 8 Go. Pour jouer en très haute qualité, streamer ou faire du montage vidéo 4K.",
+    "price": 5799000,
+    "compareAtPrice": null,
+    "currency": "TND",
+    "stock": 2,
+    "image": "/images/products/hamilcar-g17-pro/noir-1.webp",
+    "images": [
+      "/images/products/hamilcar-g17-pro/noir-1.webp",
+      "/images/products/hamilcar-g17-pro/noir-2.webp"
+    ],
+    "specs": [
+      {
+        "label": "Processeur",
+        "value": "Intel Core i7-14700HX"
+      },
+      {
+        "label": "Écran",
+        "value": "17,3\" QHD (2560×1440) 240 Hz"
+      },
+      {
+        "label": "Graphique",
+        "value": "NVIDIA GeForce RTX 4070 8 Go"
+      },
+      {
+        "label": "Poids",
+        "value": "2,8 kg"
+      },
+      {
+        "label": "Système",
+        "value": "Windows 11 Famille"
+      },
+      {
+        "label": "Ports",
+        "value": "Thunderbolt 4, 3× USB-A, HDMI 2.1, RJ45 2,5 Gb"
+      }
+    ],
+    "tags": [
+      "gaming",
+      "rtx",
+      "240hz",
+      "montage"
+    ],
+    "badges": [
+      "NOUVEAU"
+    ],
+    "isFeatured": false,
+    "warrantyMonths": 24,
+    "options": [
+      {
+        "name": "Configuration",
+        "values": [
+          "32 Go / 1 To SSD"
+        ]
+      }
+    ],
+    "defaultVariantSku": "QRT-PRT-HAMILCAR-G17-P-32GO1TOS",
+    "variants": [
+      {
+        "sku": "QRT-PRT-HAMILCAR-G17-P-32GO1TOS",
+        "label": "32 Go / 1 To SSD",
+        "options": {
+          "Configuration": "32 Go / 1 To SSD"
+        },
+        "price": 5799000,
+        "compareAtPrice": null,
+        "stock": 2,
+        "image": "/images/products/hamilcar-g17-pro/noir-1.webp",
+        "images": [
+          "/images/products/hamilcar-g17-pro/noir-1.webp",
+          "/images/products/hamilcar-g17-pro/noir-2.webp"
+        ]
+      }
+    ],
+    "isActive": true
+  },
+  {
+    "slug": "magon-pro-14",
+    "name": "Magon Pro 14",
+    "brand": "Magon",
+    "categorySlug": "portables",
+    "subcategory": "Professionnel",
+    "shortDescription": "Portable pro 14\" sécurisé avec Windows 11 Pro et lecteur d'empreinte.",
+    "description": "Le Magon Pro 14 est fait pour l'entreprise : Windows 11 Pro, lecteur d'empreinte, puce de sécurité TPM 2.0 et webcam avec cache. Robuste et discret, il tient une journée de travail complète.",
+    "price": 4299000,
+    "compareAtPrice": null,
+    "currency": "TND",
+    "stock": 4,
+    "image": "/images/products/magon-pro-14/graphite-1.webp",
+    "images": [
+      "/images/products/magon-pro-14/graphite-1.webp",
+      "/images/products/magon-pro-14/graphite-2.webp"
+    ],
+    "specs": [
+      {
+        "label": "Processeur",
+        "value": "Intel Core Ultra 7 155U"
+      },
+      {
+        "label": "Écran",
+        "value": "14\" WUXGA (1920×1200) anti-reflet"
+      },
+      {
+        "label": "Graphique",
+        "value": "Intel Graphics intégré"
+      },
+      {
+        "label": "Poids",
+        "value": "1,4 kg"
+      },
+      {
+        "label": "Autonomie",
+        "value": "Jusqu'à 12 h"
+      },
+      {
+        "label": "Système",
+        "value": "Windows 11 Pro"
+      },
+      {
+        "label": "Sécurité",
+        "value": "Lecteur d'empreinte, TPM 2.0, cache webcam"
+      }
+    ],
+    "tags": [
+      "professionnel",
+      "entreprise",
+      "windows pro"
+    ],
+    "badges": [],
+    "isFeatured": false,
+    "warrantyMonths": 36,
+    "options": [
+      {
+        "name": "Configuration",
+        "values": [
+          "16 Go / 512 Go SSD",
+          "32 Go / 1 To SSD"
+        ]
+      }
+    ],
+    "defaultVariantSku": "QRT-PRT-MAGON-PRO-14-16GO512G",
+    "variants": [
+      {
+        "sku": "QRT-PRT-MAGON-PRO-14-16GO512G",
+        "label": "16 Go / 512 Go SSD",
+        "options": {
+          "Configuration": "16 Go / 512 Go SSD"
+        },
+        "price": 4299000,
+        "compareAtPrice": null,
+        "stock": 4,
+        "image": "/images/products/magon-pro-14/graphite-1.webp",
+        "images": [
+          "/images/products/magon-pro-14/graphite-1.webp",
+          "/images/products/magon-pro-14/graphite-2.webp"
+        ]
+      },
+      {
+        "sku": "QRT-PRT-MAGON-PRO-14-32GO1TOS",
+        "label": "32 Go / 1 To SSD",
+        "options": {
+          "Configuration": "32 Go / 1 To SSD"
+        },
+        "price": 4999000,
+        "compareAtPrice": null,
+        "stock": 0,
+        "image": "/images/products/magon-pro-14/graphite-1.webp",
+        "images": [
+          "/images/products/magon-pro-14/graphite-1.webp",
+          "/images/products/magon-pro-14/graphite-2.webp"
+        ]
+      }
+    ],
+    "isActive": true
+  },
+  {
+    "slug": "zama-z5",
+    "name": "Processeur Zama Z5",
+    "brand": "Zama",
+    "categorySlug": "composants",
+    "subcategory": "Processeur",
+    "shortDescription": "Processeur 10 cœurs / 16 threads jusqu'à 4,7 GHz.",
+    "description": "Le Zama Z5 est le bon choix pour un PC de jeu ou de bureautique avancée : 10 cœurs, 16 threads et une fréquence jusqu'à 4,7 GHz. Ventirad non fourni.",
+    "price": 699000,
+    "compareAtPrice": null,
+    "currency": "TND",
+    "stock": 9,
+    "image": "/images/products/zama-z5/std-1.webp",
+    "images": [
+      "/images/products/zama-z5/std-1.webp",
+      "/images/products/zama-z5/std-2.webp"
+    ],
+    "specs": [
+      {
+        "label": "Cœurs / threads",
+        "value": "10 / 16"
+      },
+      {
+        "label": "Fréquence",
+        "value": "2,5 GHz – 4,7 GHz"
+      },
+      {
+        "label": "Cache",
+        "value": "20 Mo"
+      },
+      {
+        "label": "Socket",
+        "value": "LGA 1700"
+      },
+      {
+        "label": "TDP",
+        "value": "65 W"
+      },
+      {
+        "label": "Graphique intégré",
+        "value": "Non"
+      }
+    ],
+    "tags": [
+      "processeur",
+      "cpu",
+      "gaming"
+    ],
+    "badges": [],
+    "isFeatured": false,
+    "warrantyMonths": 36,
+    "options": [],
+    "defaultVariantSku": "QRT-CMP-ZAMA-Z5-STD",
+    "variants": [
+      {
+        "sku": "QRT-CMP-ZAMA-Z5-STD",
+        "label": "Standard",
+        "options": {},
+        "price": 699000,
+        "compareAtPrice": null,
+        "stock": 9,
+        "image": "/images/products/zama-z5/std-1.webp",
+        "images": [
+          "/images/products/zama-z5/std-1.webp",
+          "/images/products/zama-z5/std-2.webp"
+        ]
+      }
+    ],
+    "isActive": true
+  },
+  {
+    "slug": "zama-z7",
+    "name": "Processeur Zama Z7",
+    "brand": "Zama",
+    "categorySlug": "composants",
+    "subcategory": "Processeur",
+    "shortDescription": "Processeur 20 cœurs jusqu'à 5,4 GHz pour la création et le jeu.",
+    "description": "Pour les configurations exigeantes : 20 cœurs, 28 threads et jusqu'à 5,4 GHz. Idéal pour le montage vidéo, la 3D et le jeu en haute fréquence.",
+    "price": 1349000,
+    "compareAtPrice": null,
+    "currency": "TND",
+    "stock": 3,
+    "image": "/images/products/zama-z7/std-1.webp",
+    "images": [
+      "/images/products/zama-z7/std-1.webp",
+      "/images/products/zama-z7/std-2.webp"
+    ],
+    "specs": [
+      {
+        "label": "Cœurs / threads",
+        "value": "20 / 28"
+      },
+      {
+        "label": "Fréquence",
+        "value": "2,1 GHz – 5,4 GHz"
+      },
+      {
+        "label": "Cache",
+        "value": "33 Mo"
+      },
+      {
+        "label": "Socket",
+        "value": "LGA 1700"
+      },
+      {
+        "label": "TDP",
+        "value": "125 W"
+      },
+      {
+        "label": "Graphique intégré",
+        "value": "Oui"
+      }
+    ],
+    "tags": [
+      "processeur",
+      "cpu",
+      "création"
+    ],
+    "badges": [],
+    "isFeatured": false,
+    "warrantyMonths": 36,
+    "options": [],
+    "defaultVariantSku": "QRT-CMP-ZAMA-Z7-STD",
+    "variants": [
+      {
+        "sku": "QRT-CMP-ZAMA-Z7-STD",
+        "label": "Standard",
+        "options": {},
+        "price": 1349000,
+        "compareAtPrice": null,
+        "stock": 3,
+        "image": "/images/products/zama-z7/std-1.webp",
+        "images": [
+          "/images/products/zama-z7/std-1.webp",
+          "/images/products/zama-z7/std-2.webp"
+        ]
+      }
+    ],
+    "isActive": true
+  },
+  {
+    "slug": "utica-8g",
+    "name": "Carte graphique Utica 8G",
+    "brand": "Utica",
+    "categorySlug": "composants",
+    "subcategory": "Carte graphique",
+    "shortDescription": "Carte graphique 8 Go GDDR6 pour jouer en 1080p très haute qualité.",
+    "description": "L'Utica 8G offre d'excellentes performances en Full HD avec le ray tracing et l'upscaling IA. Double ventilateur silencieux, consommation modérée (115 W).",
+    "price": 1449000,
+    "compareAtPrice": null,
+    "currency": "TND",
+    "stock": 10,
+    "image": "/images/products/utica-8g/std-1.webp",
+    "images": [
+      "/images/products/utica-8g/std-1.webp",
+      "/images/products/utica-8g/std-2.webp"
+    ],
+    "specs": [
+      {
+        "label": "Mémoire",
+        "value": "8 Go GDDR6"
+      },
+      {
+        "label": "Interface",
+        "value": "PCIe 4.0 x8"
+      },
+      {
+        "label": "Sorties",
+        "value": "3× DisplayPort 1.4a, 1× HDMI 2.1"
+      },
+      {
+        "label": "Consommation",
+        "value": "115 W"
+      },
+      {
+        "label": "Alimentation conseillée",
+        "value": "550 W"
+      },
+      {
+        "label": "Longueur",
+        "value": "24 cm"
+      }
+    ],
+    "tags": [
+      "carte graphique",
+      "gpu",
+      "gaming",
+      "1080p"
+    ],
+    "badges": [],
+    "isFeatured": false,
+    "warrantyMonths": 36,
+    "options": [
+      {
+        "name": "Édition",
+        "values": [
+          "Standard",
+          "OC (overclockée)"
+        ]
+      }
+    ],
+    "defaultVariantSku": "QRT-CMP-UTICA-8G-STANDARD",
+    "variants": [
+      {
+        "sku": "QRT-CMP-UTICA-8G-STANDARD",
+        "label": "Standard",
+        "options": {
+          "Édition": "Standard"
+        },
+        "price": 1449000,
+        "compareAtPrice": null,
+        "stock": 6,
+        "image": "/images/products/utica-8g/std-1.webp",
+        "images": [
+          "/images/products/utica-8g/std-1.webp",
+          "/images/products/utica-8g/std-2.webp"
+        ]
+      },
+      {
+        "sku": "QRT-CMP-UTICA-8G-OCOVERCL",
+        "label": "OC (overclockée)",
+        "options": {
+          "Édition": "OC (overclockée)"
+        },
+        "price": 1549000,
+        "compareAtPrice": null,
+        "stock": 4,
+        "image": "/images/products/utica-8g/std-1.webp",
+        "images": [
+          "/images/products/utica-8g/std-1.webp",
+          "/images/products/utica-8g/std-2.webp"
+        ]
+      }
+    ],
+    "isActive": true
+  },
+  {
+    "slug": "utica-12g-ti",
+    "name": "Carte graphique Utica 12G Ti",
+    "brand": "Utica",
+    "categorySlug": "composants",
+    "subcategory": "Carte graphique",
+    "shortDescription": "Carte graphique 12 Go GDDR6X pour le jeu en 1440p.",
+    "description": "Avec 12 Go de mémoire GDDR6X et trois ventilateurs, l'Utica 12G Ti vise le jeu en 1440p à haute fréquence et la création (rendu 3D, IA locale).",
+    "price": 2599000,
+    "compareAtPrice": null,
+    "currency": "TND",
+    "stock": 2,
+    "image": "/images/products/utica-12g-ti/std-1.webp",
+    "images": [
+      "/images/products/utica-12g-ti/std-1.webp",
+      "/images/products/utica-12g-ti/std-2.webp"
+    ],
+    "specs": [
+      {
+        "label": "Mémoire",
+        "value": "12 Go GDDR6X"
+      },
+      {
+        "label": "Interface",
+        "value": "PCIe 4.0 x16"
+      },
+      {
+        "label": "Sorties",
+        "value": "3× DisplayPort 1.4a, 1× HDMI 2.1"
+      },
+      {
+        "label": "Consommation",
+        "value": "285 W"
+      },
+      {
+        "label": "Alimentation conseillée",
+        "value": "750 W"
+      },
+      {
+        "label": "Longueur",
+        "value": "30 cm"
+      }
+    ],
+    "tags": [
+      "carte graphique",
+      "gpu",
+      "gaming",
+      "1440p"
+    ],
+    "badges": [
+      "NOUVEAU"
+    ],
+    "isFeatured": false,
+    "warrantyMonths": 36,
+    "options": [],
+    "defaultVariantSku": "QRT-CMP-UTICA-12G-TI-STD",
+    "variants": [
+      {
+        "sku": "QRT-CMP-UTICA-12G-TI-STD",
+        "label": "Standard",
+        "options": {},
+        "price": 2599000,
+        "compareAtPrice": null,
+        "stock": 2,
+        "image": "/images/products/utica-12g-ti/std-1.webp",
+        "images": [
+          "/images/products/utica-12g-ti/std-1.webp",
+          "/images/products/utica-12g-ti/std-2.webp"
+        ]
+      }
+    ],
+    "isActive": true
+  },
+  {
+    "slug": "kerkouane-ddr5",
+    "name": "Mémoire Kerkouane DDR5",
+    "brand": "Kerkouane",
+    "categorySlug": "composants",
+    "subcategory": "Mémoire RAM",
+    "shortDescription": "Kit de mémoire DDR5 pour PC de bureau, avec dissipateur.",
+    "description": "Kit de deux barrettes DDR5 avec dissipateur aluminium. Compatible profils XMP 3.0 pour activer la vitesse annoncée en un clic dans le BIOS.",
+    "price": 289000,
+    "compareAtPrice": null,
+    "currency": "TND",
+    "stock": 23,
+    "image": "/images/products/kerkouane-ddr5/std-1.webp",
+    "images": [
+      "/images/products/kerkouane-ddr5/std-1.webp",
+      "/images/products/kerkouane-ddr5/std-2.webp"
+    ],
+    "specs": [
+      {
+        "label": "Type",
+        "value": "DDR5 DIMM (PC de bureau)"
+      },
+      {
+        "label": "Format",
+        "value": "Kit de 2 barrettes"
+      },
+      {
+        "label": "Latence",
+        "value": "CL36 (5600) / CL30 (6000)"
+      },
+      {
+        "label": "Tension",
+        "value": "1,25 V – 1,35 V"
+      },
+      {
+        "label": "Profil",
+        "value": "Intel XMP 3.0"
+      }
+    ],
+    "tags": [
+      "ram",
+      "ddr5",
+      "mémoire"
+    ],
+    "badges": [],
+    "isFeatured": false,
+    "warrantyMonths": 60,
+    "options": [
+      {
+        "name": "Capacité",
+        "values": [
+          "16 Go (2×8) – 5600 MT/s",
+          "32 Go (2×16) – 6000 MT/s"
+        ]
+      }
+    ],
+    "defaultVariantSku": "QRT-CMP-KERKOUANE-DDR5-16GO2856",
+    "variants": [
+      {
+        "sku": "QRT-CMP-KERKOUANE-DDR5-16GO2856",
+        "label": "16 Go (2×8) – 5600 MT/s",
+        "options": {
+          "Capacité": "16 Go (2×8) – 5600 MT/s"
+        },
+        "price": 289000,
+        "compareAtPrice": null,
+        "stock": 15,
+        "image": "/images/products/kerkouane-ddr5/std-1.webp",
+        "images": [
+          "/images/products/kerkouane-ddr5/std-1.webp",
+          "/images/products/kerkouane-ddr5/std-2.webp"
+        ]
+      },
+      {
+        "sku": "QRT-CMP-KERKOUANE-DDR5-32GO2166",
+        "label": "32 Go (2×16) – 6000 MT/s",
+        "options": {
+          "Capacité": "32 Go (2×16) – 6000 MT/s"
+        },
+        "price": 529000,
+        "compareAtPrice": null,
+        "stock": 8,
+        "image": "/images/products/kerkouane-ddr5/std-1.webp",
+        "images": [
+          "/images/products/kerkouane-ddr5/std-1.webp",
+          "/images/products/kerkouane-ddr5/std-2.webp"
+        ]
+      }
+    ],
+    "isActive": true
+  },
+  {
+    "slug": "byrsa-b760m",
+    "name": "Carte mère Byrsa B760M",
+    "brand": "Byrsa",
+    "categorySlug": "composants",
+    "subcategory": "Carte mère",
+    "shortDescription": "Carte mère micro-ATX DDR5 pour processeurs LGA 1700.",
+    "description": "Base solide pour un PC compact : format micro-ATX, 4 emplacements DDR5, 2 ports M.2 NVMe et un port PCIe 4.0 x16. La version Wi-Fi ajoute le Wi-Fi 6E et le Bluetooth 5.3.",
+    "price": 549000,
+    "compareAtPrice": null,
+    "currency": "TND",
+    "stock": 8,
+    "image": "/images/products/byrsa-b760m/std-1.webp",
+    "images": [
+      "/images/products/byrsa-b760m/std-1.webp",
+      "/images/products/byrsa-b760m/std-2.webp",
+      "/images/products/byrsa-b760m/wifi-1.webp",
+      "/images/products/byrsa-b760m/wifi-2.webp"
+    ],
+    "specs": [
+      {
+        "label": "Socket",
+        "value": "LGA 1700"
+      },
+      {
+        "label": "Format",
+        "value": "Micro-ATX"
+      },
+      {
+        "label": "Mémoire",
+        "value": "4× DDR5, jusqu'à 128 Go"
+      },
+      {
+        "label": "Stockage",
+        "value": "2× M.2 NVMe, 4× SATA"
+      },
+      {
+        "label": "Réseau",
+        "value": "Ethernet 2,5 Gb (+ Wi-Fi 6E selon version)"
+      }
+    ],
+    "tags": [
+      "carte mère",
+      "ddr5",
+      "micro-atx"
+    ],
+    "badges": [],
+    "isFeatured": false,
+    "warrantyMonths": 36,
+    "options": [
+      {
+        "name": "Version",
+        "values": [
+          "Standard",
+          "Wi-Fi 6E"
+        ]
+      }
+    ],
+    "defaultVariantSku": "QRT-CMP-BYRSA-B760M-STANDARD",
+    "variants": [
+      {
+        "sku": "QRT-CMP-BYRSA-B760M-STANDARD",
+        "label": "Standard",
+        "options": {
+          "Version": "Standard"
+        },
+        "price": 549000,
+        "compareAtPrice": null,
+        "stock": 5,
+        "image": "/images/products/byrsa-b760m/std-1.webp",
+        "images": [
+          "/images/products/byrsa-b760m/std-1.webp",
+          "/images/products/byrsa-b760m/std-2.webp"
+        ]
+      },
+      {
+        "sku": "QRT-CMP-BYRSA-B760M-WIFI6E",
+        "label": "Wi-Fi 6E",
+        "options": {
+          "Version": "Wi-Fi 6E"
+        },
+        "price": 649000,
+        "compareAtPrice": null,
+        "stock": 3,
+        "image": "/images/products/byrsa-b760m/wifi-1.webp",
+        "images": [
+          "/images/products/byrsa-b760m/wifi-1.webp",
+          "/images/products/byrsa-b760m/wifi-2.webp"
+        ]
+      }
+    ],
+    "isActive": true
+  },
+  {
+    "slug": "byrsa-velox-nvme",
+    "name": "SSD Byrsa Velox NVMe Gen4",
+    "brand": "Byrsa",
+    "categorySlug": "stockage",
+    "subcategory": "SSD interne NVMe",
+    "shortDescription": "SSD M.2 NVMe PCIe 4.0 jusqu'à 7 000 Mo/s en lecture.",
+    "description": "Démarrage de Windows en quelques secondes et chargements de jeux quasi instantanés. Le Velox utilise une mémoire TLC endurante et convient aux PC de bureau, aux portables et à la PS5.",
+    "price": 189000,
+    "compareAtPrice": null,
+    "currency": "TND",
+    "stock": 40,
+    "image": "/images/products/byrsa-velox-nvme/500-1.webp",
+    "images": [
+      "/images/products/byrsa-velox-nvme/500-1.webp",
+      "/images/products/byrsa-velox-nvme/500-2.webp",
+      "/images/products/byrsa-velox-nvme/1to-1.webp",
+      "/images/products/byrsa-velox-nvme/1to-2.webp",
+      "/images/products/byrsa-velox-nvme/2to-1.webp",
+      "/images/products/byrsa-velox-nvme/2to-2.webp"
+    ],
+    "specs": [
+      {
+        "label": "Format",
+        "value": "M.2 2280"
+      },
+      {
+        "label": "Interface",
+        "value": "PCIe 4.0 x4 NVMe"
+      },
+      {
+        "label": "Lecture",
+        "value": "jusqu'à 7 000 Mo/s"
+      },
+      {
+        "label": "Écriture",
+        "value": "jusqu'à 6 000 Mo/s"
+      },
+      {
+        "label": "Mémoire",
+        "value": "TLC 3D NAND"
+      }
+    ],
+    "tags": [
+      "ssd",
+      "nvme",
+      "stockage",
+      "ps5"
+    ],
+    "badges": [
+      "PROMO"
+    ],
+    "isFeatured": true,
+    "warrantyMonths": 60,
+    "options": [
+      {
+        "name": "Capacité",
+        "values": [
+          "500 Go",
+          "1 To",
+          "2 To"
+        ]
+      }
+    ],
+    "defaultVariantSku": "QRT-STO-BYRSA-VELOX-NV-500GO",
+    "variants": [
+      {
+        "sku": "QRT-STO-BYRSA-VELOX-NV-500GO",
+        "label": "500 Go",
+        "options": {
+          "Capacité": "500 Go"
+        },
+        "price": 189000,
+        "compareAtPrice": null,
+        "stock": 20,
+        "image": "/images/products/byrsa-velox-nvme/500-1.webp",
+        "images": [
+          "/images/products/byrsa-velox-nvme/500-1.webp",
+          "/images/products/byrsa-velox-nvme/500-2.webp"
+        ]
+      },
+      {
+        "sku": "QRT-STO-BYRSA-VELOX-NV-1TO",
+        "label": "1 To",
+        "options": {
+          "Capacité": "1 To"
+        },
+        "price": 299000,
+        "compareAtPrice": 349000,
+        "stock": 14,
+        "image": "/images/products/byrsa-velox-nvme/1to-1.webp",
+        "images": [
+          "/images/products/byrsa-velox-nvme/1to-1.webp",
+          "/images/products/byrsa-velox-nvme/1to-2.webp"
+        ]
+      },
+      {
+        "sku": "QRT-STO-BYRSA-VELOX-NV-2TO",
+        "label": "2 To",
+        "options": {
+          "Capacité": "2 To"
+        },
+        "price": 579000,
+        "compareAtPrice": null,
+        "stock": 6,
+        "image": "/images/products/byrsa-velox-nvme/2to-1.webp",
+        "images": [
+          "/images/products/byrsa-velox-nvme/2to-1.webp",
+          "/images/products/byrsa-velox-nvme/2to-2.webp"
+        ]
+      }
+    ],
+    "isActive": true
+  },
+  {
+    "slug": "byrsa-core-sata",
+    "name": "SSD Byrsa Core SATA 2,5\"",
+    "brand": "Byrsa",
+    "categorySlug": "stockage",
+    "subcategory": "SSD interne SATA",
+    "shortDescription": "SSD 2,5\" SATA pour donner une seconde vie à un vieux PC.",
+    "description": "Remplacez un disque dur mécanique par le Byrsa Core et votre ancien PC démarre jusqu'à 5 fois plus vite. Format 2,5\" universel, livré avec entretoise 7 mm.",
+    "price": 149000,
+    "compareAtPrice": null,
+    "currency": "TND",
+    "stock": 17,
+    "image": "/images/products/byrsa-core-sata/512-1.webp",
+    "images": [
+      "/images/products/byrsa-core-sata/512-1.webp",
+      "/images/products/byrsa-core-sata/512-2.webp",
+      "/images/products/byrsa-core-sata/1to-1.webp",
+      "/images/products/byrsa-core-sata/1to-2.webp"
+    ],
+    "specs": [
+      {
+        "label": "Format",
+        "value": "2,5\" (7 mm)"
+      },
+      {
+        "label": "Interface",
+        "value": "SATA III 6 Gb/s"
+      },
+      {
+        "label": "Lecture",
+        "value": "jusqu'à 550 Mo/s"
+      },
+      {
+        "label": "Écriture",
+        "value": "jusqu'à 500 Mo/s"
+      }
+    ],
+    "tags": [
+      "ssd",
+      "sata",
+      "upgrade"
+    ],
+    "badges": [],
+    "isFeatured": false,
+    "warrantyMonths": 36,
+    "options": [
+      {
+        "name": "Capacité",
+        "values": [
+          "512 Go",
+          "1 To"
+        ]
+      }
+    ],
+    "defaultVariantSku": "QRT-STO-BYRSA-CORE-SAT-512GO",
+    "variants": [
+      {
+        "sku": "QRT-STO-BYRSA-CORE-SAT-512GO",
+        "label": "512 Go",
+        "options": {
+          "Capacité": "512 Go"
+        },
+        "price": 149000,
+        "compareAtPrice": null,
+        "stock": 10,
+        "image": "/images/products/byrsa-core-sata/512-1.webp",
+        "images": [
+          "/images/products/byrsa-core-sata/512-1.webp",
+          "/images/products/byrsa-core-sata/512-2.webp"
+        ]
+      },
+      {
+        "sku": "QRT-STO-BYRSA-CORE-SAT-1TO",
+        "label": "1 To",
+        "options": {
+          "Capacité": "1 To"
+        },
+        "price": 249000,
+        "compareAtPrice": null,
+        "stock": 7,
+        "image": "/images/products/byrsa-core-sata/1to-1.webp",
+        "images": [
+          "/images/products/byrsa-core-sata/1to-1.webp",
+          "/images/products/byrsa-core-sata/1to-2.webp"
+        ]
+      }
+    ],
+    "isActive": true
+  },
+  {
+    "slug": "byrsa-go-portable",
+    "name": "SSD externe Byrsa Go",
+    "brand": "Byrsa",
+    "categorySlug": "stockage",
+    "subcategory": "SSD externe",
+    "shortDescription": "SSD externe USB-C de poche, 1 050 Mo/s, résistant aux chutes.",
+    "description": "Le Byrsa Go tient dans une poche et transfère un film 4K en quelques secondes. Coque en caoutchouc résistante aux chutes de 2 m, câbles USB-C et USB-A fournis.",
+    "price": 349000,
+    "compareAtPrice": null,
+    "currency": "TND",
+    "stock": 11,
+    "image": "/images/products/byrsa-go-portable/noir-1.webp",
+    "images": [
+      "/images/products/byrsa-go-portable/noir-1.webp",
+      "/images/products/byrsa-go-portable/noir-2.webp",
+      "/images/products/byrsa-go-portable/sable-1.webp",
+      "/images/products/byrsa-go-portable/sable-2.webp"
+    ],
+    "specs": [
+      {
+        "label": "Interface",
+        "value": "USB 3.2 Gen 2 (USB-C)"
+      },
+      {
+        "label": "Vitesse",
+        "value": "jusqu'à 1 050 Mo/s"
+      },
+      {
+        "label": "Résistance",
+        "value": "Chutes 2 m, IP55"
+      },
+      {
+        "label": "Dimensions",
+        "value": "8,5 × 5,5 × 1 cm"
+      },
+      {
+        "label": "Compatibilité",
+        "value": "Windows, macOS, Android, consoles"
+      }
+    ],
+    "tags": [
+      "ssd externe",
+      "usb-c",
+      "portable"
+    ],
+    "badges": [],
+    "isFeatured": false,
+    "warrantyMonths": 36,
+    "options": [
+      {
+        "name": "Capacité",
+        "values": [
+          "1 To",
+          "2 To"
+        ]
+      },
+      {
+        "name": "Couleur",
+        "values": [
+          "Noir",
+          "Sable"
+        ]
+      }
+    ],
+    "defaultVariantSku": "QRT-STO-BYRSA-GO-PORTA-1TO-NOIR",
+    "variants": [
+      {
+        "sku": "QRT-STO-BYRSA-GO-PORTA-1TO-NOIR",
+        "label": "1 To · Noir",
+        "options": {
+          "Capacité": "1 To",
+          "Couleur": "Noir"
+        },
+        "price": 349000,
+        "compareAtPrice": null,
+        "stock": 6,
+        "image": "/images/products/byrsa-go-portable/noir-1.webp",
+        "images": [
+          "/images/products/byrsa-go-portable/noir-1.webp",
+          "/images/products/byrsa-go-portable/noir-2.webp"
+        ]
+      },
+      {
+        "sku": "QRT-STO-BYRSA-GO-PORTA-1TO-SABLE",
+        "label": "1 To · Sable",
+        "options": {
+          "Capacité": "1 To",
+          "Couleur": "Sable"
+        },
+        "price": 349000,
+        "compareAtPrice": null,
+        "stock": 3,
+        "image": "/images/products/byrsa-go-portable/sable-1.webp",
+        "images": [
+          "/images/products/byrsa-go-portable/sable-1.webp",
+          "/images/products/byrsa-go-portable/sable-2.webp"
+        ]
+      },
+      {
+        "sku": "QRT-STO-BYRSA-GO-PORTA-2TO-NOIR",
+        "label": "2 To · Noir",
+        "options": {
+          "Capacité": "2 To",
+          "Couleur": "Noir"
+        },
+        "price": 599000,
+        "compareAtPrice": null,
+        "stock": 2,
+        "image": "/images/products/byrsa-go-portable/noir-1.webp",
+        "images": [
+          "/images/products/byrsa-go-portable/noir-1.webp",
+          "/images/products/byrsa-go-portable/noir-2.webp"
+        ]
+      }
+    ],
+    "isActive": true
+  },
+  {
+    "slug": "byrsa-vault-hdd",
+    "name": "Disque dur externe Byrsa Vault",
+    "brand": "Byrsa",
+    "categorySlug": "stockage",
+    "subcategory": "Disque dur externe",
+    "shortDescription": "Disque dur externe 2,5\" USB 3.0 pour sauvegarder photos et documents.",
+    "description": "Beaucoup d'espace pour un petit prix : idéal pour sauvegarder vos photos, vos documents et vos jeux. Alimenté par le câble USB, sans adaptateur secteur.",
+    "price": 279000,
+    "compareAtPrice": null,
+    "currency": "TND",
+    "stock": 9,
+    "image": "/images/products/byrsa-vault-hdd/noir-1.webp",
+    "images": [
+      "/images/products/byrsa-vault-hdd/noir-1.webp",
+      "/images/products/byrsa-vault-hdd/noir-2.webp"
+    ],
+    "specs": [
+      {
+        "label": "Format",
+        "value": "2,5\" externe"
+      },
+      {
+        "label": "Interface",
+        "value": "USB 3.0 (compatible USB 2.0)"
+      },
+      {
+        "label": "Vitesse",
+        "value": "jusqu'à 130 Mo/s"
+      },
+      {
+        "label": "Alimentation",
+        "value": "Par le port USB"
+      }
+    ],
+    "tags": [
+      "disque dur",
+      "sauvegarde",
+      "usb"
+    ],
+    "badges": [],
+    "isFeatured": false,
+    "warrantyMonths": 24,
+    "options": [
+      {
+        "name": "Capacité",
+        "values": [
+          "2 To",
+          "4 To"
+        ]
+      }
+    ],
+    "defaultVariantSku": "QRT-STO-BYRSA-VAULT-HD-2TO",
+    "variants": [
+      {
+        "sku": "QRT-STO-BYRSA-VAULT-HD-2TO",
+        "label": "2 To",
+        "options": {
+          "Capacité": "2 To"
+        },
+        "price": 279000,
+        "compareAtPrice": null,
+        "stock": 8,
+        "image": "/images/products/byrsa-vault-hdd/noir-1.webp",
+        "images": [
+          "/images/products/byrsa-vault-hdd/noir-1.webp",
+          "/images/products/byrsa-vault-hdd/noir-2.webp"
+        ]
+      },
+      {
+        "sku": "QRT-STO-BYRSA-VAULT-HD-4TO",
+        "label": "4 To",
+        "options": {
+          "Capacité": "4 To"
+        },
+        "price": 429000,
+        "compareAtPrice": null,
+        "stock": 1,
+        "image": "/images/products/byrsa-vault-hdd/noir-1.webp",
+        "images": [
+          "/images/products/byrsa-vault-hdd/noir-1.webp",
+          "/images/products/byrsa-vault-hdd/noir-2.webp"
+        ]
+      }
+    ],
+    "isActive": true
+  },
+  {
+    "slug": "salammbo-v24",
+    "name": "Écran Salammbô V24",
+    "brand": "Salammbô",
+    "categorySlug": "ecrans",
+    "subcategory": "Bureautique",
+    "shortDescription": "Écran 24\" Full HD IPS 100 Hz, bords fins, mode lumière bleue réduite.",
+    "description": "Un écran confortable pour le travail et les études : dalle IPS aux couleurs fidèles, 100 Hz pour un affichage fluide et mode lumière bleue réduite pour les longues journées.",
+    "price": 399000,
+    "compareAtPrice": null,
+    "currency": "TND",
+    "stock": 11,
+    "image": "/images/products/salammbo-v24/std-1.webp",
+    "images": [
+      "/images/products/salammbo-v24/std-1.webp",
+      "/images/products/salammbo-v24/std-2.webp"
+    ],
+    "specs": [
+      {
+        "label": "Taille",
+        "value": "23,8\""
+      },
+      {
+        "label": "Résolution",
+        "value": "1920×1080 (Full HD)"
+      },
+      {
+        "label": "Dalle",
+        "value": "IPS"
+      },
+      {
+        "label": "Fréquence",
+        "value": "100 Hz"
+      },
+      {
+        "label": "Connectique",
+        "value": "HDMI, VGA"
+      },
+      {
+        "label": "VESA",
+        "value": "100×100"
+      }
+    ],
+    "tags": [
+      "écran",
+      "bureautique",
+      "full hd"
+    ],
+    "badges": [],
+    "isFeatured": false,
+    "warrantyMonths": 24,
+    "options": [],
+    "defaultVariantSku": "QRT-ECR-SALAMMBO-V24-STD",
+    "variants": [
+      {
+        "sku": "QRT-ECR-SALAMMBO-V24-STD",
+        "label": "Standard",
+        "options": {},
+        "price": 399000,
+        "compareAtPrice": null,
+        "stock": 11,
+        "image": "/images/products/salammbo-v24/std-1.webp",
+        "images": [
+          "/images/products/salammbo-v24/std-1.webp",
+          "/images/products/salammbo-v24/std-2.webp"
+        ]
+      }
+    ],
+    "isActive": true
+  },
+  {
+    "slug": "salammbo-g27",
+    "name": "Écran gaming Salammbô G27",
+    "brand": "Salammbô",
+    "categorySlug": "ecrans",
+    "subcategory": "Gaming",
+    "shortDescription": "Écran gaming QHD 180 Hz, 1 ms, compatible G-Sync et FreeSync.",
+    "description": "Résolution QHD bien plus nette que le Full HD et 180 Hz pour une fluidité maximale. Temps de réponse 1 ms et compatibilité G-Sync / FreeSync contre les déchirures d'image.",
+    "price": 949000,
+    "compareAtPrice": null,
+    "currency": "TND",
+    "stock": 7,
+    "image": "/images/products/salammbo-g27/std-1.webp",
+    "images": [
+      "/images/products/salammbo-g27/std-1.webp",
+      "/images/products/salammbo-g27/std-2.webp"
+    ],
+    "specs": [
+      {
+        "label": "Résolution",
+        "value": "2560×1440 (QHD)"
+      },
+      {
+        "label": "Dalle",
+        "value": "Fast IPS"
+      },
+      {
+        "label": "Fréquence",
+        "value": "180 Hz"
+      },
+      {
+        "label": "Temps de réponse",
+        "value": "1 ms (GtG)"
+      },
+      {
+        "label": "Connectique",
+        "value": "2× HDMI 2.0, DisplayPort 1.4"
+      },
+      {
+        "label": "Pied",
+        "value": "Réglable en hauteur et inclinaison"
+      }
+    ],
+    "tags": [
+      "écran",
+      "gaming",
+      "qhd",
+      "180hz"
+    ],
+    "badges": [],
+    "isFeatured": true,
+    "warrantyMonths": 36,
+    "options": [
+      {
+        "name": "Taille",
+        "values": [
+          "27\"",
+          "32\""
+        ]
+      }
+    ],
+    "defaultVariantSku": "QRT-ECR-SALAMMBO-G27-27",
+    "variants": [
+      {
+        "sku": "QRT-ECR-SALAMMBO-G27-27",
+        "label": "27\"",
+        "options": {
+          "Taille": "27\""
+        },
+        "price": 949000,
+        "compareAtPrice": null,
+        "stock": 5,
+        "image": "/images/products/salammbo-g27/std-1.webp",
+        "images": [
+          "/images/products/salammbo-g27/std-1.webp",
+          "/images/products/salammbo-g27/std-2.webp"
+        ]
+      },
+      {
+        "sku": "QRT-ECR-SALAMMBO-G27-32",
+        "label": "32\"",
+        "options": {
+          "Taille": "32\""
+        },
+        "price": 1249000,
+        "compareAtPrice": null,
+        "stock": 2,
+        "image": "/images/products/salammbo-g27/std-1.webp",
+        "images": [
+          "/images/products/salammbo-g27/std-1.webp",
+          "/images/products/salammbo-g27/std-2.webp"
+        ]
+      }
+    ],
+    "isActive": true
+  },
+  {
+    "slug": "salammbo-p27-4k",
+    "name": "Écran Salammbô P27 4K USB-C",
+    "brand": "Salammbô",
+    "categorySlug": "ecrans",
+    "subcategory": "Professionnel",
+    "shortDescription": "Écran 27\" 4K calibré, USB-C 90 W : un seul câble pour votre portable.",
+    "description": "Pour la photo, la vidéo et le design : 4K UHD, 99 % sRGB calibré en usine. Le port USB-C 90 W affiche l'image et recharge votre portable avec un seul câble.",
+    "price": 1499000,
+    "compareAtPrice": null,
+    "currency": "TND",
+    "stock": 3,
+    "image": "/images/products/salammbo-p27-4k/std-1.webp",
+    "images": [
+      "/images/products/salammbo-p27-4k/std-1.webp",
+      "/images/products/salammbo-p27-4k/std-2.webp"
+    ],
+    "specs": [
+      {
+        "label": "Taille",
+        "value": "27\""
+      },
+      {
+        "label": "Résolution",
+        "value": "3840×2160 (4K UHD)"
+      },
+      {
+        "label": "Couleurs",
+        "value": "99 % sRGB, calibré en usine"
+      },
+      {
+        "label": "USB-C",
+        "value": "Vidéo + charge 90 W"
+      },
+      {
+        "label": "Connectique",
+        "value": "HDMI 2.0, DisplayPort, hub USB"
+      },
+      {
+        "label": "Pied",
+        "value": "Hauteur, pivot, rotation"
+      }
+    ],
+    "tags": [
+      "écran",
+      "4k",
+      "usb-c",
+      "création"
+    ],
+    "badges": [],
+    "isFeatured": false,
+    "warrantyMonths": 36,
+    "options": [],
+    "defaultVariantSku": "QRT-ECR-SALAMMBO-P27-4-STD",
+    "variants": [
+      {
+        "sku": "QRT-ECR-SALAMMBO-P27-4-STD",
+        "label": "Standard",
+        "options": {},
+        "price": 1499000,
+        "compareAtPrice": null,
+        "stock": 3,
+        "image": "/images/products/salammbo-p27-4k/std-1.webp",
+        "images": [
+          "/images/products/salammbo-p27-4k/std-1.webp",
+          "/images/products/salammbo-p27-4k/std-2.webp"
+        ]
+      }
+    ],
+    "isActive": true
+  },
+  {
+    "slug": "salammbo-c34-ultrawide",
+    "name": "Écran incurvé Salammbô C34",
+    "brand": "Salammbô",
+    "categorySlug": "ecrans",
+    "subcategory": "Ultra-large",
+    "shortDescription": "Écran incurvé 34\" ultra-large WQHD 165 Hz pour l'immersion et le multitâche.",
+    "description": "Format 21:9 et courbure 1500R : l'équivalent de deux écrans sans bordure au milieu. Parfait pour les jeux de course, la simulation et le travail sur plusieurs fenêtres.",
+    "price": 1699000,
+    "compareAtPrice": 1899000,
+    "currency": "TND",
+    "stock": 2,
+    "image": "/images/products/salammbo-c34-ultrawide/std-1.webp",
+    "images": [
+      "/images/products/salammbo-c34-ultrawide/std-1.webp",
+      "/images/products/salammbo-c34-ultrawide/std-2.webp"
+    ],
+    "specs": [
+      {
+        "label": "Taille",
+        "value": "34\" incurvé (1500R)"
+      },
+      {
+        "label": "Résolution",
+        "value": "3440×1440 (WQHD)"
+      },
+      {
+        "label": "Format",
+        "value": "21:9"
+      },
+      {
+        "label": "Fréquence",
+        "value": "165 Hz"
+      },
+      {
+        "label": "Connectique",
+        "value": "2× HDMI 2.0, DisplayPort 1.4"
+      }
+    ],
+    "tags": [
+      "écran",
+      "ultrawide",
+      "incurvé",
+      "gaming"
+    ],
+    "badges": [
+      "PROMO"
+    ],
+    "isFeatured": false,
+    "warrantyMonths": 36,
+    "options": [],
+    "defaultVariantSku": "QRT-ECR-SALAMMBO-C34-U-STD",
+    "variants": [
+      {
+        "sku": "QRT-ECR-SALAMMBO-C34-U-STD",
+        "label": "Standard",
+        "options": {},
+        "price": 1699000,
+        "compareAtPrice": 1899000,
+        "stock": 2,
+        "image": "/images/products/salammbo-c34-ultrawide/std-1.webp",
+        "images": [
+          "/images/products/salammbo-c34-ultrawide/std-1.webp",
+          "/images/products/salammbo-c34-ultrawide/std-2.webp"
+        ]
+      }
+    ],
+    "isActive": true
+  },
+  {
+    "slug": "dougga-k75",
+    "name": "Clavier mécanique Dougga K75",
+    "brand": "Dougga",
+    "categorySlug": "accessoires",
+    "subcategory": "Clavier",
+    "shortDescription": "Clavier mécanique 75 % sans fil (Bluetooth + 2,4 GHz), switches remplaçables.",
+    "description": "Compact et silencieux grâce à sa mousse interne, le K75 se connecte en Bluetooth, en 2,4 GHz ou en filaire. Les switches sont remplaçables sans soudure. Rouges = linéaires et doux ; Marrons = légère bosse tactile, idéal pour taper.",
+    "price": 219000,
+    "compareAtPrice": null,
+    "currency": "TND",
+    "stock": 20,
+    "image": "/images/products/dougga-k75/noir-1.webp",
+    "images": [
+      "/images/products/dougga-k75/noir-1.webp",
+      "/images/products/dougga-k75/noir-2.webp",
+      "/images/products/dougga-k75/pourpre-1.webp",
+      "/images/products/dougga-k75/pourpre-2.webp"
+    ],
+    "specs": [
+      {
+        "label": "Format",
+        "value": "75 % (84 touches)"
+      },
+      {
+        "label": "Connexion",
+        "value": "Bluetooth 5.1, 2,4 GHz, USB-C"
+      },
+      {
+        "label": "Switches",
+        "value": "Remplaçables à chaud"
+      },
+      {
+        "label": "Autonomie",
+        "value": "Jusqu'à 200 h (sans rétroéclairage)"
+      },
+      {
+        "label": "Compatibilité",
+        "value": "Windows, macOS"
+      }
+    ],
+    "tags": [
+      "clavier",
+      "mécanique",
+      "sans fil",
+      "azerty"
+    ],
+    "badges": [],
+    "isFeatured": true,
+    "warrantyMonths": 24,
+    "options": [
+      {
+        "name": "Disposition",
+        "values": [
+          "AZERTY (FR)",
+          "QWERTY (US)"
+        ]
+      },
+      {
+        "name": "Switches",
+        "values": [
+          "Rouges (linéaires)",
+          "Marrons (tactiles)"
+        ]
+      },
+      {
+        "name": "Couleur",
+        "values": [
+          "Noir",
+          "Pourpre"
+        ]
+      }
+    ],
+    "defaultVariantSku": "QRT-ACC-DOUGGA-K75-AZERTYFR-ROUGESLI-NOIR",
+    "variants": [
+      {
+        "sku": "QRT-ACC-DOUGGA-K75-AZERTYFR-ROUGESLI-NOIR",
+        "label": "AZERTY (FR) · Rouges (linéaires) · Noir",
+        "options": {
+          "Disposition": "AZERTY (FR)",
+          "Switches": "Rouges (linéaires)",
+          "Couleur": "Noir"
+        },
+        "price": 219000,
+        "compareAtPrice": null,
+        "stock": 8,
+        "image": "/images/products/dougga-k75/noir-1.webp",
+        "images": [
+          "/images/products/dougga-k75/noir-1.webp",
+          "/images/products/dougga-k75/noir-2.webp"
+        ]
+      },
+      {
+        "sku": "QRT-ACC-DOUGGA-K75-AZERTYFR-MARRONST-NOIR",
+        "label": "AZERTY (FR) · Marrons (tactiles) · Noir",
+        "options": {
+          "Disposition": "AZERTY (FR)",
+          "Switches": "Marrons (tactiles)",
+          "Couleur": "Noir"
+        },
+        "price": 219000,
+        "compareAtPrice": null,
+        "stock": 5,
+        "image": "/images/products/dougga-k75/noir-1.webp",
+        "images": [
+          "/images/products/dougga-k75/noir-1.webp",
+          "/images/products/dougga-k75/noir-2.webp"
+        ]
+      },
+      {
+        "sku": "QRT-ACC-DOUGGA-K75-QWERTYUS-ROUGESLI-NOIR",
+        "label": "QWERTY (US) · Rouges (linéaires) · Noir",
+        "options": {
+          "Disposition": "QWERTY (US)",
+          "Switches": "Rouges (linéaires)",
+          "Couleur": "Noir"
+        },
+        "price": 219000,
+        "compareAtPrice": null,
+        "stock": 3,
+        "image": "/images/products/dougga-k75/noir-1.webp",
+        "images": [
+          "/images/products/dougga-k75/noir-1.webp",
+          "/images/products/dougga-k75/noir-2.webp"
+        ]
+      },
+      {
+        "sku": "QRT-ACC-DOUGGA-K75-AZERTYFR-ROUGESLI-POURPRE",
+        "label": "AZERTY (FR) · Rouges (linéaires) · Pourpre",
+        "options": {
+          "Disposition": "AZERTY (FR)",
+          "Switches": "Rouges (linéaires)",
+          "Couleur": "Pourpre"
+        },
+        "price": 239000,
+        "compareAtPrice": null,
+        "stock": 4,
+        "image": "/images/products/dougga-k75/pourpre-1.webp",
+        "images": [
+          "/images/products/dougga-k75/pourpre-1.webp",
+          "/images/products/dougga-k75/pourpre-2.webp"
+        ]
+      }
+    ],
+    "isActive": true
+  },
+  {
+    "slug": "dougga-m3",
+    "name": "Souris sans fil Dougga M3",
+    "brand": "Dougga",
+    "categorySlug": "accessoires",
+    "subcategory": "Souris",
+    "shortDescription": "Souris sans fil silencieuse, 18 mois d'autonomie.",
+    "description": "Clics silencieux, forme confortable pour droitiers et gauchers, et jusqu'à 18 mois d'autonomie sur une pile AA. Récepteur USB rangé sous la souris.",
+    "price": 89000,
+    "compareAtPrice": null,
+    "currency": "TND",
+    "stock": 37,
+    "image": "/images/products/dougga-m3/noir-1.webp",
+    "images": [
+      "/images/products/dougga-m3/noir-1.webp",
+      "/images/products/dougga-m3/noir-2.webp",
+      "/images/products/dougga-m3/blanc-1.webp",
+      "/images/products/dougga-m3/blanc-2.webp",
+      "/images/products/dougga-m3/sable-1.webp",
+      "/images/products/dougga-m3/sable-2.webp"
+    ],
+    "specs": [
+      {
+        "label": "Connexion",
+        "value": "2,4 GHz (récepteur USB) + Bluetooth"
+      },
+      {
+        "label": "Capteur",
+        "value": "Optique 4 000 DPI"
+      },
+      {
+        "label": "Autonomie",
+        "value": "Jusqu'à 18 mois (1 pile AA)"
+      },
+      {
+        "label": "Boutons",
+        "value": "3, clics silencieux"
+      },
+      {
+        "label": "Poids",
+        "value": "85 g"
+      }
+    ],
+    "tags": [
+      "souris",
+      "sans fil",
+      "silencieuse"
+    ],
+    "badges": [],
+    "isFeatured": false,
+    "warrantyMonths": 24,
+    "options": [
+      {
+        "name": "Couleur",
+        "values": [
+          "Noir",
+          "Blanc",
+          "Sable"
+        ]
+      }
+    ],
+    "defaultVariantSku": "QRT-ACC-DOUGGA-M3-NOIR",
+    "variants": [
+      {
+        "sku": "QRT-ACC-DOUGGA-M3-NOIR",
+        "label": "Noir",
+        "options": {
+          "Couleur": "Noir"
+        },
+        "price": 89000,
+        "compareAtPrice": null,
+        "stock": 25,
+        "image": "/images/products/dougga-m3/noir-1.webp",
+        "images": [
+          "/images/products/dougga-m3/noir-1.webp",
+          "/images/products/dougga-m3/noir-2.webp"
+        ]
+      },
+      {
+        "sku": "QRT-ACC-DOUGGA-M3-BLANC",
+        "label": "Blanc",
+        "options": {
+          "Couleur": "Blanc"
+        },
+        "price": 89000,
+        "compareAtPrice": null,
+        "stock": 12,
+        "image": "/images/products/dougga-m3/blanc-1.webp",
+        "images": [
+          "/images/products/dougga-m3/blanc-1.webp",
+          "/images/products/dougga-m3/blanc-2.webp"
+        ]
+      },
+      {
+        "sku": "QRT-ACC-DOUGGA-M3-SABLE",
+        "label": "Sable",
+        "options": {
+          "Couleur": "Sable"
+        },
+        "price": 89000,
+        "compareAtPrice": null,
+        "stock": 0,
+        "image": "/images/products/dougga-m3/sable-1.webp",
+        "images": [
+          "/images/products/dougga-m3/sable-1.webp",
+          "/images/products/dougga-m3/sable-2.webp"
+        ]
+      }
+    ],
+    "isActive": true
+  },
+  {
+    "slug": "dougga-m8-gaming",
+    "name": "Souris gaming Dougga M8",
+    "brand": "Dougga",
+    "categorySlug": "accessoires",
+    "subcategory": "Souris",
+    "shortDescription": "Souris gaming légère (63 g), capteur 26 000 DPI, câble paracorde.",
+    "description": "Ultra-légère pour des mouvements rapides et précis : capteur 26 000 DPI, switches optiques testés pour 90 millions de clics et câble paracorde souple.",
+    "price": 159000,
+    "compareAtPrice": null,
+    "currency": "TND",
+    "stock": 10,
+    "image": "/images/products/dougga-m8-gaming/noir-1.webp",
+    "images": [
+      "/images/products/dougga-m8-gaming/noir-1.webp",
+      "/images/products/dougga-m8-gaming/noir-2.webp"
+    ],
+    "specs": [
+      {
+        "label": "Capteur",
+        "value": "Optique 26 000 DPI"
+      },
+      {
+        "label": "Poids",
+        "value": "63 g"
+      },
+      {
+        "label": "Switches",
+        "value": "Optiques, 90 M de clics"
+      },
+      {
+        "label": "Câble",
+        "value": "Paracorde 1,8 m"
+      },
+      {
+        "label": "Taux de rapport",
+        "value": "1 000 Hz"
+      }
+    ],
+    "tags": [
+      "souris",
+      "gaming",
+      "légère"
+    ],
+    "badges": [],
+    "isFeatured": false,
+    "warrantyMonths": 24,
+    "options": [],
+    "defaultVariantSku": "QRT-ACC-DOUGGA-M8-GAMI-STD",
+    "variants": [
+      {
+        "sku": "QRT-ACC-DOUGGA-M8-GAMI-STD",
+        "label": "Standard",
+        "options": {},
+        "price": 159000,
+        "compareAtPrice": null,
+        "stock": 10,
+        "image": "/images/products/dougga-m8-gaming/noir-1.webp",
+        "images": [
+          "/images/products/dougga-m8-gaming/noir-1.webp",
+          "/images/products/dougga-m8-gaming/noir-2.webp"
+        ]
+      }
+    ],
+    "isActive": true
+  },
+  {
+    "slug": "dougga-h7",
+    "name": "Casque gaming Dougga H7",
+    "brand": "Dougga",
+    "categorySlug": "accessoires",
+    "subcategory": "Casque",
+    "shortDescription": "Casque gaming son surround 7.1, micro antibruit détachable.",
+    "description": "Coussinets à mémoire de forme pour les longues sessions, son surround 7.1 virtuel pour repérer les pas de vos adversaires et micro détachable avec réduction de bruit.",
+    "price": 249000,
+    "compareAtPrice": null,
+    "currency": "TND",
+    "stock": 10,
+    "image": "/images/products/dougga-h7/noir-1.webp",
+    "images": [
+      "/images/products/dougga-h7/noir-1.webp",
+      "/images/products/dougga-h7/noir-2.webp",
+      "/images/products/dougga-h7/pourpre-1.webp",
+      "/images/products/dougga-h7/pourpre-2.webp"
+    ],
+    "specs": [
+      {
+        "label": "Connexion",
+        "value": "Jack 3,5 mm + adaptateur USB"
+      },
+      {
+        "label": "Haut-parleurs",
+        "value": "50 mm"
+      },
+      {
+        "label": "Son",
+        "value": "Surround 7.1 virtuel (USB)"
+      },
+      {
+        "label": "Micro",
+        "value": "Détachable, antibruit"
+      },
+      {
+        "label": "Poids",
+        "value": "290 g"
+      }
+    ],
+    "tags": [
+      "casque",
+      "gaming",
+      "micro"
+    ],
+    "badges": [],
+    "isFeatured": false,
+    "warrantyMonths": 24,
+    "options": [
+      {
+        "name": "Couleur",
+        "values": [
+          "Noir",
+          "Pourpre"
+        ]
+      }
+    ],
+    "defaultVariantSku": "QRT-ACC-DOUGGA-H7-NOIR",
+    "variants": [
+      {
+        "sku": "QRT-ACC-DOUGGA-H7-NOIR",
+        "label": "Noir",
+        "options": {
+          "Couleur": "Noir"
+        },
+        "price": 249000,
+        "compareAtPrice": null,
+        "stock": 7,
+        "image": "/images/products/dougga-h7/noir-1.webp",
+        "images": [
+          "/images/products/dougga-h7/noir-1.webp",
+          "/images/products/dougga-h7/noir-2.webp"
+        ]
+      },
+      {
+        "sku": "QRT-ACC-DOUGGA-H7-POURPRE",
+        "label": "Pourpre",
+        "options": {
+          "Couleur": "Pourpre"
+        },
+        "price": 249000,
+        "compareAtPrice": null,
+        "stock": 3,
+        "image": "/images/products/dougga-h7/pourpre-1.webp",
+        "images": [
+          "/images/products/dougga-h7/pourpre-1.webp",
+          "/images/products/dougga-h7/pourpre-2.webp"
+        ]
+      }
+    ],
+    "isActive": true
+  },
+  {
+    "slug": "dougga-c1-webcam",
+    "name": "Webcam Dougga C1",
+    "brand": "Dougga",
+    "categorySlug": "accessoires",
+    "subcategory": "Webcam",
+    "shortDescription": "Webcam avec deux micros et cache de confidentialité.",
+    "description": "Image nette et lumineuse même dans une pièce peu éclairée, deux micros stéréo et un cache de confidentialité intégré. Brancher et utiliser : aucun pilote à installer.",
+    "price": 139000,
+    "compareAtPrice": null,
+    "currency": "TND",
+    "stock": 13,
+    "image": "/images/products/dougga-c1-webcam/1080-1.webp",
+    "images": [
+      "/images/products/dougga-c1-webcam/1080-1.webp",
+      "/images/products/dougga-c1-webcam/1080-2.webp",
+      "/images/products/dougga-c1-webcam/4k-1.webp",
+      "/images/products/dougga-c1-webcam/4k-2.webp"
+    ],
+    "specs": [
+      {
+        "label": "Micro",
+        "value": "2 micros stéréo"
+      },
+      {
+        "label": "Mise au point",
+        "value": "Automatique"
+      },
+      {
+        "label": "Champ de vision",
+        "value": "90°"
+      },
+      {
+        "label": "Fixation",
+        "value": "Clip écran + filetage trépied"
+      },
+      {
+        "label": "Connexion",
+        "value": "USB-A / USB-C (câble 1,5 m)"
+      }
+    ],
+    "tags": [
+      "webcam",
+      "visio",
+      "télétravail"
+    ],
+    "badges": [],
+    "isFeatured": false,
+    "warrantyMonths": 24,
+    "options": [
+      {
+        "name": "Résolution",
+        "values": [
+          "1080p 30 i/s",
+          "4K 30 i/s"
+        ]
+      }
+    ],
+    "defaultVariantSku": "QRT-ACC-DOUGGA-C1-WEBC-1080P30I",
+    "variants": [
+      {
+        "sku": "QRT-ACC-DOUGGA-C1-WEBC-1080P30I",
+        "label": "1080p 30 i/s",
+        "options": {
+          "Résolution": "1080p 30 i/s"
+        },
+        "price": 139000,
+        "compareAtPrice": null,
+        "stock": 9,
+        "image": "/images/products/dougga-c1-webcam/1080-1.webp",
+        "images": [
+          "/images/products/dougga-c1-webcam/1080-1.webp",
+          "/images/products/dougga-c1-webcam/1080-2.webp"
+        ]
+      },
+      {
+        "sku": "QRT-ACC-DOUGGA-C1-WEBC-4K30IS",
+        "label": "4K 30 i/s",
+        "options": {
+          "Résolution": "4K 30 i/s"
+        },
+        "price": 299000,
+        "compareAtPrice": null,
+        "stock": 4,
+        "image": "/images/products/dougga-c1-webcam/4k-1.webp",
+        "images": [
+          "/images/products/dougga-c1-webcam/4k-1.webp",
+          "/images/products/dougga-c1-webcam/4k-2.webp"
+        ]
+      }
+    ],
+    "isActive": true
+  },
+  {
+    "slug": "dougga-hub-7en1",
+    "name": "Hub USB-C Dougga 7-en-1",
+    "brand": "Dougga",
+    "categorySlug": "accessoires",
+    "subcategory": "Hub & adaptateur",
+    "shortDescription": "Hub USB-C 7-en-1 : HDMI 4K, 3 USB, lecteurs SD et charge 100 W.",
+    "description": "Ajoutez à votre portable tous les ports qui manquent : HDMI 4K 60 Hz, trois ports USB, lecteurs de cartes SD et microSD et un port USB-C de charge jusqu'à 100 W.",
+    "price": 99000,
+    "compareAtPrice": null,
+    "currency": "TND",
+    "stock": 18,
+    "image": "/images/products/dougga-hub-7en1/gris-1.webp",
+    "images": [
+      "/images/products/dougga-hub-7en1/gris-1.webp",
+      "/images/products/dougga-hub-7en1/gris-2.webp"
+    ],
+    "specs": [
+      {
+        "label": "Ports",
+        "value": "HDMI 4K60, 2× USB-A 3.0, 1× USB-C données, SD, microSD, USB-C PD 100 W"
+      },
+      {
+        "label": "Câble",
+        "value": "15 cm"
+      },
+      {
+        "label": "Boîtier",
+        "value": "Aluminium"
+      }
+    ],
+    "tags": [
+      "hub",
+      "usb-c",
+      "adaptateur"
+    ],
+    "badges": [],
+    "isFeatured": false,
+    "warrantyMonths": 12,
+    "options": [],
+    "defaultVariantSku": "QRT-ACC-DOUGGA-HUB-7EN-STD",
+    "variants": [
+      {
+        "sku": "QRT-ACC-DOUGGA-HUB-7EN-STD",
+        "label": "Standard",
+        "options": {},
+        "price": 99000,
+        "compareAtPrice": null,
+        "stock": 18,
+        "image": "/images/products/dougga-hub-7en1/gris-1.webp",
+        "images": [
+          "/images/products/dougga-hub-7en1/gris-1.webp",
+          "/images/products/dougga-hub-7en1/gris-2.webp"
+        ]
+      }
+    ],
+    "isActive": true
+  }
+]

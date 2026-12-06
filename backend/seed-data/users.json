@@ -1,0 +1,37 @@
+[
+  {
+    "firstName": "Admin",
+    "lastName": "QART",
+    "email": "admin@qart.test",
+    "password": "Admin#2026",
+    "role": "admin"
+  },
+  {
+    "firstName": "Yasmine",
+    "lastName": "Ben Salah",
+    "email": "yasmine@qart.test",
+    "password": "Client#2026",
+    "role": "customer",
+    "address": {
+      "line1": "12 rue de Carthage",
+      "city": "La Marsa",
+      "governorate": "Tunis",
+      "postalCode": "2070",
+      "phone": "+216 22 123 456"
+    }
+  },
+  {
+    "firstName": "Karim",
+    "lastName": "Trabelsi",
+    "email": "karim@qart.test",
+    "password": "Client#2026",
+    "role": "customer",
+    "address": {
+      "line1": "5 avenue Habib Bourguiba",
+      "city": "Sousse",
+      "governorate": "Sousse",
+      "postalCode": "4000",
+      "phone": "+216 98 765 432"
+    }
+  }
+]

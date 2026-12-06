@@ -1,0 +1,17 @@
+:root {
+  --qart-purple: #4A1942;  /* Pourpre de Tyr - primaire */
+  --qart-night:  #2A0E26;  /* Pourpre nocturne */
+  --qart-gold:   #C9973A;  /* Or de Byrsa - accent */
+  --qart-sand:   #F4ECDF;  /* Sable de Carthage - fond */
+  --qart-stone:  #FFFBF4;  /* Calcaire - surfaces */
+  --qart-ink:    #1C1320;  /* Encre punique - texte */
+  --qart-muted:  #6B5A63;
+  --qart-success:#2F7D4F;
+  --qart-error:  #B3261E;
+  --radius: 12px;
+  --font-display: "Syne", sans-serif;
+  --font-body: "IBM Plex Sans", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+}
+/* Google Fonts:
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet"> */

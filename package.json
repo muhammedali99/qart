@@ -1,0 +1,21 @@
+{
+  "name": "qart",
+  "version": "1.0.0",
+  "private": true,
+  "description": "QART — e-commerce de matériel informatique (React/TS + Express + MongoDB + Stripe)",
+  "scripts": {
+    "install:all": "npm install && npm --prefix backend install && npm --prefix frontend install",
+    "dev": "concurrently -k -n api,web -c magenta,yellow \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "start": "npm --prefix backend start",
+    "build": "npm --prefix frontend run build",
+    "seed": "npm --prefix backend run seed",
+    "test": "npm --prefix backend test && npm --prefix frontend test",
+    "lint": "npm --prefix backend run lint && npm --prefix frontend run lint && npm --prefix frontend run typecheck",
+    "db:up": "docker run -d --name qart-mongo -p 127.0.0.1:27017:27017 -v qart-mongo-data:/data/db mongo:7",
+    "stripe:listen": "stripe listen --forward-to localhost:4000/api/webhooks/stripe",
+    "docker:up": "docker compose up --build"
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.7"
+  }
+}

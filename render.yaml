@@ -1,0 +1,33 @@
+# Render Blueprint — the whole shop as ONE free web service (API + built frontend, one URL).
+# Render → New → Blueprint → this repo. The only value to enter is MONGODB_URI (Atlas).
+#
+# - Deploys automatically on every push to main, but only once the GitHub Actions checks pass.
+# - On an empty database the server imports the catalogue, the test accounts and demo orders.
+# - Stripe is optional: add STRIPE_SECRET_KEY, STRIPE_WEBHOOK_SECRET and
+#   VITE_STRIPE_PUBLISHABLE_KEY later in the service's Environment tab (a redeploy follows).
+services:
+  - type: web
+    name: qart
+    runtime: node
+    plan: free
+    region: frankfurt # closest Render region to Tunisia
+    branch: main
+    buildCommand: npm ci --prefix backend --omit=dev && npm ci --prefix frontend --include=dev && npm --prefix frontend run build
+    startCommand: node backend/src/server.js
+    healthCheckPath: /api/health
+    autoDeployTrigger: checksPass
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: "22"
+      - key: MONGODB_URI
+        sync: false
+      - key: AUTO_SEED
+        value: "true"
+      - key: JWT_SECRET
+        generateValue: true
+      - key: STRIPE_CURRENCY
+        value: tnd
+      - key: TND_TO_EUR_RATE
+        value: "0.29"

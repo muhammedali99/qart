@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "hero-tech",
+    "title": "Le port de la tech.",
+    "subtitle": "Portables, composants et accessoires livrés partout en Tunisie.",
+    "image": "/images/banners/hero-tech.webp",
+    "ctaLabel": "Voir le catalogue",
+    "ctaHref": "/catalogue"
+  },
+  {
+    "slug": "promo-stockage",
+    "title": "Jusqu'à -14 % sur le stockage",
+    "subtitle": "SSD NVMe, SSD externes et disques durs.",
+    "image": "/images/banners/promo-stockage.webp",
+    "ctaLabel": "Voir le catalogue",
+    "ctaHref": "/catalogue"
+  },
+  {
+    "slug": "rentree-etudiants",
+    "title": "Équipé pour les études",
+    "subtitle": "Portables légers, souris et casques à prix doux.",
+    "image": "/images/banners/rentree-etudiants.webp",
+    "ctaLabel": "Voir le catalogue",
+    "ctaHref": "/catalogue"
+  }
+]

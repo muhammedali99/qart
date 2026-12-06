@@ -1,0 +1,121 @@
+{
+  "storeName": "QART",
+  "tagline": "Le port de la tech.",
+  "currency": "TND",
+  "currencyMinorUnit": 1000,
+  "priceUnit": "millimes (integer). 2 899,000 DT = 2899000",
+  "displayFormat": "2 899,000 DT",
+  "pricesIncludeVat": true,
+  "vatRate": 0.19,
+  "cart": {
+    "expiresAfterDays": 7,
+    "maxQuantityPerLine": 5
+  },
+  "shippingMethods": [
+    {
+      "code": "standard",
+      "label": "Livraison standard (2 à 4 jours ouvrés)",
+      "price": 8000,
+      "freeFrom": 500000,
+      "governorates": "all"
+    },
+    {
+      "code": "express",
+      "label": "Express Grand Tunis (24 h)",
+      "price": 15000,
+      "freeFrom": null,
+      "governorates": [
+        "Tunis",
+        "Ariana",
+        "Ben Arous",
+        "La Manouba"
+      ]
+    },
+    {
+      "code": "pickup",
+      "label": "Retrait en boutique",
+      "price": 0,
+      "freeFrom": null,
+      "governorates": "all"
+    }
+  ],
+  "governorates": [
+    "Ariana",
+    "Béja",
+    "Ben Arous",
+    "Bizerte",
+    "Gabès",
+    "Gafsa",
+    "Jendouba",
+    "Kairouan",
+    "Kasserine",
+    "Kébili",
+    "Le Kef",
+    "Mahdia",
+    "La Manouba",
+    "Médenine",
+    "Monastir",
+    "Nabeul",
+    "Sfax",
+    "Sidi Bouzid",
+    "Siliana",
+    "Sousse",
+    "Tataouine",
+    "Tozeur",
+    "Tunis",
+    "Zaghouan"
+  ],
+  "address": {
+    "postalCodePattern": "^\\d{4}$",
+    "phonePattern": "^(\\+216)?\\s?[2-9]\\d{7}$"
+  },
+  "orderStatuses": [
+    {
+      "code": "pending",
+      "label": "En attente de paiement"
+    },
+    {
+      "code": "paid",
+      "label": "Payée"
+    },
+    {
+      "code": "failed",
+      "label": "Paiement échoué"
+    },
+    {
+      "code": "cancelled",
+      "label": "Annulée"
+    },
+    {
+      "code": "shipped",
+      "label": "Expédiée"
+    },
+    {
+      "code": "delivered",
+      "label": "Livrée"
+    }
+  ],
+  "stripeTestCards": [
+    {
+      "number": "4242 4242 4242 4242",
+      "result": "Paiement accepté"
+    },
+    {
+      "number": "4000 0025 0000 3155",
+      "result": "Demande une authentification 3D Secure"
+    },
+    {
+      "number": "4000 0000 0000 9995",
+      "result": "Refusé : fonds insuffisants"
+    },
+    {
+      "number": "4000 0000 0000 0002",
+      "result": "Refusé : carte refusée"
+    }
+  ],
+  "contact": {
+    "email": "[contact@qart.tn]",
+    "phone": "[+216 XX XXX XXX]",
+    "address": "[Adresse de la boutique]"
+  }
+}

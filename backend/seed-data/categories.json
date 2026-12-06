@@ -1,0 +1,37 @@
+[
+  {
+    "slug": "portables",
+    "name": "Portables",
+    "description": "Ultrabooks, PC portables bureautique, gaming et professionnels.",
+    "order": 1,
+    "image": "/images/categories/portables.webp"
+  },
+  {
+    "slug": "composants",
+    "name": "Composants",
+    "description": "Processeurs, cartes graphiques, mémoire et cartes mères pour monter ou upgrader votre PC.",
+    "order": 2,
+    "image": "/images/categories/composants.webp"
+  },
+  {
+    "slug": "stockage",
+    "name": "Stockage",
+    "description": "SSD internes NVMe et SATA, SSD et disques durs externes.",
+    "order": 3,
+    "image": "/images/categories/stockage.webp"
+  },
+  {
+    "slug": "ecrans",
+    "name": "Écrans",
+    "description": "Écrans bureautique, gaming, 4K et ultra-larges.",
+    "order": 4,
+    "image": "/images/categories/ecrans.webp"
+  },
+  {
+    "slug": "accessoires",
+    "name": "Accessoires",
+    "description": "Claviers, souris, casques, webcams et hubs USB-C.",
+    "order": 5,
+    "image": "/images/categories/accessoires.webp"
+  }
+]
