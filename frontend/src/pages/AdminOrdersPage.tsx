@@ -204,47 +204,47 @@ export default function AdminOrdersPage() {
             </p>
 
             {/* Desktop: table */}
-            <div className="hidden overflow-hidden rounded-[var(--radius-card)] border border-line bg-surface md:block">
+            <div className="hidden overflow-x-auto rounded-[var(--radius-card)] border border-line bg-surface md:block">
               <table className="w-full text-left text-[14px]">
                 <thead className="label-mono border-b border-line bg-sand/40 text-[11px] text-muted">
                   <tr>
-                    <th scope="col" className="px-5 py-3 font-medium">Commande</th>
-                    <th scope="col" className="px-5 py-3 font-medium">Client</th>
-                    <th scope="col" className="hidden px-5 py-3 font-medium xl:table-cell">Articles</th>
-                    <th scope="col" className="px-5 py-3 font-medium">Livraison</th>
-                    <th scope="col" className="px-5 py-3 text-right font-medium">Total</th>
-                    <th scope="col" className="px-5 py-3 font-medium">Statut</th>
-                    <th scope="col" className="px-5 py-3"><span className="sr-only">Action</span></th>
+                    <th scope="col" className="px-4 py-3 font-medium">Commande</th>
+                    <th scope="col" className="px-4 py-3 font-medium">Client</th>
+                    <th scope="col" className="hidden px-4 py-3 font-medium xl:table-cell">Articles</th>
+                    <th scope="col" className="px-4 py-3 font-medium">Livraison</th>
+                    <th scope="col" className="px-4 py-3 text-right font-medium">Total</th>
+                    <th scope="col" className="px-4 py-3 font-medium">Statut</th>
+                    <th scope="col" className="px-4 py-3"><span className="sr-only">Action</span></th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-line">
                   {orders.map((o) => (
                     <tr key={o.id} className="align-middle transition-colors hover:bg-sand/30">
-                      <td className="px-5 py-4">
+                      <td className="px-4 py-4">
                         <Link to={`/commande/${o.id}`} className="font-mono font-medium whitespace-nowrap text-brand hover:underline">
                           {o.number}
                         </Link>
                         <p className="text-[12.5px] whitespace-nowrap text-muted">{shortDate(o.createdAt)}</p>
                         <Issues o={o} />
                       </td>
-                      <td className="max-w-[220px] px-5 py-4">
+                      <td className="max-w-[220px] px-4 py-4">
                         <Customer o={o} />
                       </td>
-                      <td className="hidden px-5 py-4 xl:table-cell">
+                      <td className="hidden px-4 py-4 xl:table-cell">
                         <div className="flex items-center gap-3">
                           <OrderThumbs order={o} size="sm" />
-                          <span className="text-[13px] whitespace-nowrap text-muted">{plural(itemCount(o), 'article')}</span>
+                          <span className="hidden text-[13px] whitespace-nowrap text-muted 2xl:inline">{plural(itemCount(o), 'article')}</span>
                         </div>
                       </td>
-                      <td className="px-5 py-4">
+                      <td className="px-4 py-4">
                         <p>{o.shippingAddress.governorate}</p>
                         <p className="text-[12.5px] whitespace-nowrap text-muted">{methodName(o.shippingMethod.label)}</p>
                       </td>
-                      <td className="px-5 py-4 text-right font-mono whitespace-nowrap">{formatTND(o.total)}</td>
-                      <td className="px-5 py-4 whitespace-nowrap">
+                      <td className="px-4 py-4 text-right font-mono whitespace-nowrap">{formatTND(o.total)}</td>
+                      <td className="px-4 py-4 whitespace-nowrap">
                         <Badge tone={STATUS_TONE[o.status]}>{o.statusLabel}</Badge>
                       </td>
-                      <td className="px-5 py-4 text-right whitespace-nowrap">{action(o)}</td>
+                      <td className="px-4 py-4 text-right whitespace-nowrap">{action(o)}</td>
                     </tr>
                   ))}
                 </tbody>
