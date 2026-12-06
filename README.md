@@ -139,7 +139,7 @@ Sans clés Stripe, tout fonctionne sauf la création du paiement : l'interface l
 | `4000 0000 0000 9995` | Refusé : fonds insuffisants |
 | `4000 0000 0000 0002` | Refusé : carte refusée |
 
-Date d'expiration future, CVC et code postal quelconques. Si votre compte Stripe refuse le TND : `STRIPE_CURRENCY=eur`.
+Date d'expiration future, CVC et code postal quelconques. Si votre compte Stripe refuse le TND (« Invalid currency: tnd », cas des comptes hors Tunisie) : `STRIPE_CURRENCY=eur`. C'est la valeur utilisée en production (`render.yaml`).
 
 ## Tests
 

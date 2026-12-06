@@ -23,6 +23,7 @@ Livrer une boutique en ligne complète et déployable : catalogue, panier, paiem
 - **Bannières avec texte intégré.** Les visuels fournis contiennent déjà titre et bouton. Superposer du texte HTML l'aurait dupliqué : chaque diapositive est donc un lien unique dont le nom accessible reprend le titre et le sous-titre. Sur mobile, l'image est recadrée sur la zone de texte.
 - **Règles React récentes.** Le linter signalait des `setState` dans des effets. Les corriger (état dérivé d'une clé plutôt que réinitialisé dans un effet) a supprimé des rendus en cascade.
 - **Vérification visuelle.** Des captures d'écran automatisées (Chrome headless) ont révélé un bouton « + » qui débordait des cartes produit sur mobile, et un tiroir de panier sans nom accessible ; ce second point a été détecté par un test Testing Library.
+- **Le TND refusé en production.** En ligne, Stripe a répondu « Invalid currency: tnd » : un compte ouvert hors de Tunisie n'accepte pas le dinar. Le serveur ne journalisait pas la cause, l'interface affichait seulement « service indisponible ». Après ajout d'un log de l'erreur Stripe, la cause était lisible dans les logs Render ; le repli prévu par le cahier des charges (`STRIPE_CURRENCY=eur` + `TND_TO_EUR_RATE`) a suffi, sans changer le code.
 
 ## Ce que je referais autrement
 

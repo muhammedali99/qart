@@ -27,7 +27,9 @@ services:
         value: "true"
       - key: JWT_SECRET
         generateValue: true
+      # Brief fallback: Stripe accounts outside Tunisia refuse TND ("Invalid currency: tnd"),
+      # so totals are converted server-side to EUR with TND_TO_EUR_RATE and shown on the payment step.
       - key: STRIPE_CURRENCY
-        value: tnd
+        value: eur
       - key: TND_TO_EUR_RATE
         value: "0.29"
