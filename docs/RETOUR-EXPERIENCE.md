@@ -25,6 +25,7 @@ Livrer une boutique en ligne complète et déployable : catalogue, panier, paiem
 - **Vérification visuelle.** Des captures d'écran automatisées (Chrome headless) ont révélé un bouton « + » qui débordait des cartes produit sur mobile, et un tiroir de panier sans nom accessible ; ce second point a été détecté par un test Testing Library.
 - **Le TND refusé en production.** En ligne, Stripe a répondu « Invalid currency: tnd » : un compte ouvert hors de Tunisie n'accepte pas le dinar. Le serveur ne journalisait pas la cause, l'interface affichait seulement « service indisponible ». Après ajout d'un log de l'erreur Stripe, la cause était lisible dans les logs Render ; le repli prévu par le cahier des charges (`STRIPE_CURRENCY=eur` + `TND_TO_EUR_RATE`) a suffi, sans changer le code.
 - **Un bug que seuls les vrais paiements montraient.** Le Payment Element était configuré pour ne pas demander l'e-mail (`billingDetails.email: 'never'`), mais l'e-mail n'était pas renvoyé à `confirmPayment` : Stripe.js lève alors une exception, et le bouton restait bloqué sur « Traitement en cours ». Les tests mockaient le composant entier, donc rien ne l'avait signalé. Un paiement réel en mode test, piloté dans Chrome headless, l'a révélé ; le composant a désormais ses propres tests (paramètres envoyés à Stripe, erreur de carte, exception).
+- **La traduction automatique du navigateur faisait planter le paiement.** Chrome proposait de traduire le site (en français) ; une fois la page traduite, cliquer sur « Continuer vers le paiement » affichait « Failed to execute 'insertBefore' ». Google Translate remplace les nœuds texte par des balises `<font>` ; React insérait ensuite le spinner du bouton devant un nœud texte qui n'était plus dans la page. Le libellé des boutons est désormais dans son propre `<span>`, une page d'erreur en français remplace l'écran technique de React Router, et un test simule la traduction pour verrouiller le correctif.
 
 ## Ce que je referais autrement
 
@@ -35,4 +36,4 @@ Livrer une boutique en ligne complète et déployable : catalogue, panier, paiem
 
 ## Bilan
 
-L'essentiel de la valeur est dans les cas limites : stock, idempotence, devise à trois décimales, accès aux commandes d'invités. Les isoler dans des services testables (79 tests backend, 52 tests frontend) a permis de faire évoluer l'interface avec confiance.
+L'essentiel de la valeur est dans les cas limites : stock, idempotence, devise à trois décimales, accès aux commandes d'invités. Les isoler dans des services testables (79 tests backend, 55 tests frontend) a permis de faire évoluer l'interface avec confiance.

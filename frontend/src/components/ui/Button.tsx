@@ -48,7 +48,9 @@ export function Button({ variant, size, block, loading, icon, children, classNam
       {...rest}
     >
       {loading ? <Spinner size={20} tone={variant === 'primary' ? 'gold' : 'brand'} label="Traitement en cours" /> : icon}
-      {children}
+      {/* The label sits in its own element: browser translation (Google Translate) and extensions
+          replace bare text nodes, and React would then crash inserting the spinner before them. */}
+      <span>{children}</span>
     </button>
   );
 }

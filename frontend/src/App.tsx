@@ -12,6 +12,7 @@ import CataloguePage from '@/pages/CataloguePage';
 import ProductPage from '@/pages/ProductPage';
 import CartPage from '@/pages/CartPage';
 import NotFoundPage from '@/pages/NotFoundPage';
+import RouteErrorPage from '@/pages/RouteErrorPage';
 
 // Heavier / less visited routes are code-split (Stripe.js is only loaded on the payment page).
 const CheckoutPage = lazy(() => import('@/pages/CheckoutPage'));
@@ -27,20 +28,27 @@ const page = (node: ReactNode) => <Suspense fallback={<PageLoader />}>{node}</Su
 export const routes = [
   {
     element: <Layout />,
+    errorElement: <RouteErrorPage />, // last resort if the layout itself fails
     children: [
-      { path: '/', element: <HomePage /> },
-      { path: '/catalogue', element: <CataloguePage /> },
-      { path: '/categorie/:slug', element: <CataloguePage /> },
-      { path: '/produit/:slug', element: <ProductPage /> },
-      { path: '/panier', element: <CartPage /> },
-      { path: '/paiement', element: page(<CheckoutPage />) },
-      { path: '/commande/:id', element: page(<OrderPage />) },
-      { path: '/commandes', element: page(<OrdersPage />) },
-      { path: '/compte', element: page(<AccountPage />) },
-      { path: '/connexion', element: page(<LoginPage />) },
-      { path: '/inscription', element: page(<RegisterPage />) },
-      { path: '/admin', element: page(<AdminOrdersPage />) },
-      { path: '*', element: <NotFoundPage /> },
+      {
+        // Pathless route: a crash in any page renders RouteErrorPage inside the layout.
+        errorElement: <RouteErrorPage />,
+        children: [
+          { path: '/', element: <HomePage /> },
+          { path: '/catalogue', element: <CataloguePage /> },
+          { path: '/categorie/:slug', element: <CataloguePage /> },
+          { path: '/produit/:slug', element: <ProductPage /> },
+          { path: '/panier', element: <CartPage /> },
+          { path: '/paiement', element: page(<CheckoutPage />) },
+          { path: '/commande/:id', element: page(<OrderPage />) },
+          { path: '/commandes', element: page(<OrdersPage />) },
+          { path: '/compte', element: page(<AccountPage />) },
+          { path: '/connexion', element: page(<LoginPage />) },
+          { path: '/inscription', element: page(<RegisterPage />) },
+          { path: '/admin', element: page(<AdminOrdersPage />) },
+          { path: '*', element: <NotFoundPage /> },
+        ],
+      },
     ],
   },
 ];
