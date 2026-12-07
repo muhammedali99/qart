@@ -146,7 +146,7 @@ Date d'expiration future, CVC et code postal quelconques. Si votre compte Stripe
 ```bash
 npm test                       # backend + frontend
 npm --prefix backend test      # 79 tests : unitaires + intégration API (MongoDB en mémoire, Stripe mocké)
-npm --prefix frontend test     # 49 tests : composants, pages (paiement, compte, back-office), client API
+npm --prefix frontend test     # 52 tests : composants, formulaire Stripe, pages (paiement, compte, back-office), client API
 npm run lint                   # ESLint backend + frontend, vérification TypeScript
 ```
 

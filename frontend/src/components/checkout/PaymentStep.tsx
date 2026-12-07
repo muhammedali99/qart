@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
 import { useNavigate } from 'react-router';
-import { loadStripe, type Appearance, type Stripe } from '@stripe/stripe-js';
+import { loadStripe, type Appearance, type PaymentIntentResult as StripeConfirmResult, type Stripe } from '@stripe/stripe-js';
 import { Elements, PaymentElement, useElements, useStripe } from '@stripe/react-stripe-js';
 import { env } from '@/lib/env';
 import { formatCharge } from '@/lib/format';
@@ -78,7 +78,10 @@ function TestCards({ cards }: { cards: StoreConfig['stripeTestCards'] }) {
   );
 }
 
-function PaymentForm({ intent }: { intent: PaymentIntentResult }) {
+/** Billing details the Payment Element does not ask for (the checkout form already collected them). */
+type Billing = { email: string; name: string };
+
+function PaymentForm({ intent, billing }: { intent: PaymentIntentResult; billing: Billing }) {
   const stripe = useStripe();
   const elements = useElements();
   const navigate = useNavigate();
@@ -96,11 +99,24 @@ function PaymentForm({ intent }: { intent: PaymentIntentResult }) {
 
     orderStore.save({ id: intent.orderId, number: intent.orderNumber, token: intent.accessToken, createdAt: new Date().toISOString() });
 
-    const { error: stripeError, paymentIntent } = await stripe.confirmPayment({
-      elements,
-      confirmParams: { return_url: `${window.location.origin}${orderPath}` },
-      redirect: 'if_required', // 3-D Secure opens in a modal; only redirect-based methods leave the page
-    });
+    let result: StripeConfirmResult;
+    try {
+      result = await stripe.confirmPayment({
+        elements,
+        confirmParams: {
+          return_url: `${window.location.origin}${orderPath}`,
+          // Required: the Payment Element is told not to collect the e-mail (fields.billingDetails.email = 'never').
+          payment_method_data: { billing_details: { email: billing.email, name: billing.name } },
+        },
+        redirect: 'if_required', // 3-D Secure opens in a modal; only redirect-based methods leave the page
+      });
+    } catch {
+      // Stripe.js integration errors are thrown, not returned: never leave the button spinning.
+      setError('Le paiement n’a pas pu aboutir. Réessayez ou utilisez une autre carte.');
+      setSubmitting(false);
+      return;
+    }
+    const { error: stripeError, paymentIntent } = result;
 
     if (stripeError) {
       setError(
@@ -139,7 +155,7 @@ function PaymentForm({ intent }: { intent: PaymentIntentResult }) {
   );
 }
 
-export function PaymentStep({ intent, config }: { intent: PaymentIntentResult; config?: StoreConfig }) {
+export function PaymentStep({ intent, config, billing }: { intent: PaymentIntentResult; config?: StoreConfig; billing: Billing }) {
   const stripe = getStripe();
   const options = useMemo(() => ({ clientSecret: intent.clientSecret, appearance, locale: 'fr' as const }), [intent.clientSecret]);
 
@@ -161,7 +177,7 @@ export function PaymentStep({ intent, config }: { intent: PaymentIntentResult; c
       {env.stripeTestMode && config?.stripeTestCards && <TestCards cards={config.stripeTestCards} />}
       {/* key: remount Elements when a new PaymentIntent is created */}
       <Elements key={intent.clientSecret} stripe={stripe} options={options}>
-        <PaymentForm intent={intent} />
+        <PaymentForm intent={intent} billing={billing} />
       </Elements>
     </div>
   );

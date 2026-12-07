@@ -213,7 +213,11 @@ export default function CheckoutPage() {
                   </h2>
                   <span className="font-mono text-[12px] text-muted">Commande {intent.orderNumber}</span>
                 </div>
-                <PaymentStep intent={intent} config={config} />
+                <PaymentStep
+                  intent={intent}
+                  config={config}
+                  billing={{ email: details?.email ?? '', name: `${details?.firstName ?? ''} ${details?.lastName ?? ''}`.trim() }}
+                />
               </section>
             </>
           )}
