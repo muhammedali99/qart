@@ -4,6 +4,18 @@ Plateforme e-commerce de matériel informatique pour la Tunisie : catalogue, pan
 
 **Stack :** React 19 + TypeScript (Vite) · Node.js / Express 5 · MongoDB (Mongoose) · Stripe Payment Element · Jest / Supertest / Testing Library · Docker · GitHub Actions · Render + Vercel.
 
+### Démo en ligne
+
+**https://qart-a8l8.onrender.com**
+
+| Compte | Identifiants | Accès |
+|---|---|---|
+| Administrateur | `admin@qart.test` / `Admin#2026` | back-office (expédier / livrer, chiffre d'affaires) |
+| Cliente | `yasmine@qart.test` / `Client#2026` | historique de commandes, profil, adresse |
+
+- Paiement en mode test : carte `4242 4242 4242 4242`, date future, CVC quelconque (autres cartes de test affichées sur la page de paiement). Le compte Stripe étant hors de Tunisie, le total en dinars est débité en euros (`STRIPE_CURRENCY=eur`, montant converti affiché).
+- Hébergement gratuit Render : après 15 min sans visite, le premier chargement prend environ une minute.
+
 ---
 
 ## Sommaire
